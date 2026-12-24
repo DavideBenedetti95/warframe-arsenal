@@ -231,6 +231,18 @@
             }
           },
           {
+            "relic": "Lith N27",
+            "era": "Lith",
+            "code": "N27",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          },
+          {
             "relic": "Lith S3",
             "era": "Lith",
             "code": "S3",
@@ -311,6 +323,18 @@
             }
           },
           {
+            "relic": "Axi S22",
+            "era": "Axi",
+            "code": "S22",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
             "relic": "Lith V8",
             "era": "Lith",
             "code": "V8",
@@ -358,6 +382,18 @@
             "relic": "Axi N2",
             "era": "Axi",
             "code": "N2",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          },
+          {
+            "relic": "Meso C16",
+            "era": "Meso",
+            "code": "C16",
             "rarity": "Uncommon",
             "chances": {
               "Intact": 11,
@@ -474,6 +510,18 @@
             "relic": "Neo A10",
             "era": "Neo",
             "code": "A10",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 10,
+              "Intact": 2,
+              "Exceptional": 4,
+              "Flawless": 6
+            }
+          },
+          {
+            "relic": "Neo A26",
+            "era": "Neo",
+            "code": "A26",
             "rarity": "Uncommon",
             "chances": {
               "Radiant": 10,
@@ -1020,7 +1068,7 @@
     "name": "Banshee",
     "slug": "banshee",
     "masteryReq": 0,
-    "description": "Banshee’s call heralds death. She maintains crowd control and identifies enemy weak points with sonic attacks. Few can hold their position when struck by her force.",
+    "description": "Banshee's call heralds death. She maintains crowd control and identifies enemy weak points with sonic attacks. Few can hold their position when struck by her force.",
     "imageUrl": "https://cdn.warframestat.us/img/Banshee.png",
     "wikiUrl": "https://wiki.warframe.com/w/Banshee",
     "health": 270,
@@ -1031,22 +1079,22 @@
     "abilities": [
       {
         "name": "Sonic Boom",
-        "description": "Banshee emits a sonic shockwave that pushes targets in range with enough force to incapacitate or kill attackers."
+        "description": "Banshee emits a sonic shockwave that pushes targets in range with enough force to incapacitate attackers and reduce their Armor."
       },
       {
         "name": "Sonar",
-        "description": "Using acoustic location, Banshee's Sonar power finds and tracks enemies, and exposes critical weak spots to everyone in your squad."
+        "description": "Using acoustic location, Banshee's Sonar power finds and tracks enemies, and exposes critical weak points to everyone in your squad."
       },
       {
         "name": "Silence",
-        "description": "Using Silence surrounds Banshee in an aura that stuns enemies and will limit their perceptions and tactical response to gunfire and Warframe attacks."
+        "description": "Using Silence surrounds Banshee in an aura that stuns enemies, limits their perception and tactical response to gunfire and Warframe attacks, and renders them unable to activate their abilities."
       },
       {
         "name": "Sound Quake",
-        "description": "Channeling all of her acoustic energy into the environment, Banshee uses ultrasonic reverberations to violently shake the ground."
+        "description": "Channeling all of her acoustic energy into the environment, Banshee uses ultrasonic reverberations to violently shake the ground in a targeted area."
       }
     ],
-    "passiveDescription": "Weapon noises are hushed so that enemies cannot hear them.",
+    "passiveDescription": "Banshee pierces the ears of enemies within a |RADIUS|m radius when casting Abilities, applying max <DT_PUNCTURE_COLOR>Puncture Status Effect. Additionally, Banshee's weapon noise is hushed.",
     "isPrime": false,
     "variantType": null,
     "variants": [
@@ -1061,6 +1109,11 @@
         "type": "Market",
         "method": "Acquisto diretto",
         "detail": "225 Platinum"
+      },
+      {
+        "type": "Blueprint",
+        "method": "Market Blueprint",
+        "detail": "35000 Credits"
       }
     ],
     "components": [
@@ -1119,22 +1172,22 @@
     "abilities": [
       {
         "name": "Sonic Boom",
-        "description": "Banshee emits a sonic shockwave that pushes targets in range with enough force to incapacitate or kill attackers."
+        "description": "Banshee emits a sonic shockwave that pushes targets in range with enough force to incapacitate attackers and reduce their Armor."
       },
       {
         "name": "Sonar",
-        "description": "Using acoustic location, Banshee's Sonar power finds and tracks enemies, and exposes critical weak spots to everyone in your squad."
+        "description": "Using acoustic location, Banshee's Sonar power finds and tracks enemies, and exposes critical weak points to everyone in your squad."
       },
       {
         "name": "Silence",
-        "description": "Using Silence surrounds Banshee in an aura that stuns enemies and will limit their perceptions and tactical response to gunfire and Warframe attacks."
+        "description": "Using Silence surrounds Banshee in an aura that stuns enemies, limits their perception and tactical response to gunfire and Warframe attacks, and renders them unable to activate their abilities."
       },
       {
         "name": "Sound Quake",
-        "description": "Channeling all of her acoustic energy into the environment, Banshee uses ultrasonic reverberations to violently shake the ground."
+        "description": "Channeling all of her acoustic energy into the environment, Banshee uses ultrasonic reverberations to violently shake the ground in a targeted area."
       }
     ],
-    "passiveDescription": "Weapon noises are hushed so that enemies cannot hear them.",
+    "passiveDescription": "Banshee pierces the ears of enemies within a |RADIUS|m radius when casting Abilities, applying max <DT_PUNCTURE_COLOR>Puncture Status Effect. Additionally, Banshee's weapon noise is hushed.",
     "isPrime": true,
     "variantType": "Prime",
     "variants": [
@@ -2009,6 +2062,89 @@
     "aura": "naramon"
   },
   {
+    "name": "Brysko",
+    "slug": "brysko",
+    "masteryReq": 0,
+    "description": "The name's Brysko. A stranger in his own city, he sticks to the shadows of Fornax backed up only by his hat, his gun, and his hound. Ready to deal a Deadman's Hand at the first sign of trouble.",
+    "imageUrl": "https://cdn.warframestat.us/img/Brysko.png",
+    "wikiUrl": "https://wiki.warframe.com/w/Brysko",
+    "health": 675,
+    "shield": 200,
+    "armor": 600,
+    "energy": 175,
+    "sprint": 1.1,
+    "abilities": [
+      {
+        "name": "Deadman's Hand",
+        "description": "Throw a volley of kinetic Portau cards, inflicting high <DT_ELECTRICITY_COLOR>Electricity Damage and Status Effect on nearby foes."
+      },
+      {
+        "name": "Takedown",
+        "description": "Command Brysko’s trusty hound Laika to round up nearby enemies, slowly drawing them in. Damage to any ensnared foe is distributed to all those afflicted."
+      },
+      {
+        "name": "Blood Gambit",
+        "description": "Finish the fight at any cost. With Blood Gambit active, upfront damage is reduced and the remainder is distributed as <DT_SLASH_COLOR>Slash Status Effect over time. Ability Attacks gain Life Steal and a large Multishot bonus. Kills have a chance to clear the <DT_SLASH_COLOR>Slash Status Effect. "
+      },
+      {
+        "name": "Corecracker",
+        "description": "Brandish the Corecracker, Brysko’s devastating Exalted revolver. Kill shots spawn an oversphere that targets nearby enemies with precision blasts of <DT_SENTIENT_COLOR>Tau Damage and Status Effect."
+      }
+    ],
+    "passiveDescription": "CORE RETRIEVER: Upon receiving fatal damage, take control of Laika to collect the sentient cores needed to revive Brysko.",
+    "isPrime": false,
+    "variantType": null,
+    "variants": [],
+    "acquisition": [],
+    "components": [
+      {
+        "name": "Blueprint",
+        "fullName": "Brysko Blueprint",
+        "ducats": null,
+        "tradable": false,
+        "relics": []
+      },
+      {
+        "name": "Chassis",
+        "fullName": "Brysko Chassis",
+        "ducats": null,
+        "tradable": false,
+        "relics": []
+      },
+      {
+        "name": "Chimeric Distillate",
+        "fullName": "Brysko Chimeric Distillate",
+        "ducats": null,
+        "tradable": false,
+        "relics": []
+      },
+      {
+        "name": "Neuroptics",
+        "fullName": "Brysko Neuroptics",
+        "ducats": null,
+        "tradable": false,
+        "relics": []
+      },
+      {
+        "name": "Systems",
+        "fullName": "Brysko Systems",
+        "ducats": null,
+        "tradable": false,
+        "relics": []
+      }
+    ],
+    "buildTime": 259200,
+    "buildPrice": 25000,
+    "vaulted": false,
+    "sex": "Male",
+    "introduced": "Update 45",
+    "polarities": [
+      "aura",
+      "vazarin"
+    ],
+    "aura": "vazarin"
+  },
+  {
     "name": "Caliban",
     "slug": "caliban",
     "masteryReq": 0,
@@ -2179,6 +2315,18 @@
             }
           },
           {
+            "relic": "Meso K9",
+            "era": "Meso",
+            "code": "K9",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          },
+          {
             "relic": "Meso V11",
             "era": "Meso",
             "code": "V11",
@@ -2213,6 +2361,18 @@
               "Flawless": 17,
               "Radiant": 20
             }
+          },
+          {
+            "relic": "Meso V18",
+            "era": "Meso",
+            "code": "V18",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
           }
         ]
       },
@@ -2222,6 +2382,18 @@
         "ducats": 15,
         "tradable": true,
         "relics": [
+          {
+            "relic": "Axi K13",
+            "era": "Axi",
+            "code": "K13",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
           {
             "relic": "Axi P10",
             "era": "Axi",
@@ -2235,9 +2407,33 @@
             }
           },
           {
+            "relic": "Axi S21",
+            "era": "Axi",
+            "code": "S21",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
             "relic": "Lith K12",
             "era": "Lith",
             "code": "K12",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
+            "relic": "Lith P10",
+            "era": "Lith",
+            "code": "P10",
             "rarity": "Uncommon",
             "chances": {
               "Radiant": 16.67,
@@ -2269,6 +2465,18 @@
               "Exceptional": 23.33,
               "Intact": 25.33
             }
+          },
+          {
+            "relic": "Neo C10",
+            "era": "Neo",
+            "code": "C10",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
           }
         ]
       },
@@ -2278,6 +2486,18 @@
         "ducats": 100,
         "tradable": true,
         "relics": [
+          {
+            "relic": "Axi C13",
+            "era": "Axi",
+            "code": "C13",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 10,
+              "Intact": 2,
+              "Exceptional": 4,
+              "Flawless": 6
+            }
+          },
           {
             "relic": "Lith C13",
             "era": "Lith",
@@ -2326,6 +2546,30 @@
             "relic": "Axi C11",
             "era": "Axi",
             "code": "C11",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 10,
+              "Intact": 2,
+              "Exceptional": 4,
+              "Flawless": 6
+            }
+          },
+          {
+            "relic": "Neo C11",
+            "era": "Neo",
+            "code": "C11",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 10,
+              "Intact": 2,
+              "Exceptional": 4,
+              "Flawless": 6
+            }
+          },
+          {
+            "relic": "Neo C12",
+            "era": "Neo",
+            "code": "C12",
             "rarity": "Uncommon",
             "chances": {
               "Radiant": 10,
@@ -2444,8 +2688,8 @@
         "relics": []
       },
       {
-        "name": "Volt Neuroptics",
-        "fullName": "Chroma Volt Neuroptics",
+        "name": "Neuroptics",
+        "fullName": "Chroma Neuroptics",
         "ducats": null,
         "tradable": false,
         "relics": []
@@ -2865,7 +3109,13 @@
     "passiveDescription": "Citrine grants nearby allies |BASE| health regeneration per second. Pick up a Health Orb to increase regeneration by |HPS|, up to a maximum of |MAX|.",
     "isPrime": false,
     "variantType": null,
-    "variants": [],
+    "variants": [
+      {
+        "name": "Citrine Prime",
+        "slug": "citrine-prime",
+        "type": "Prime"
+      }
+    ],
     "acquisition": [
       {
         "type": "Market",
@@ -2876,7 +3126,7 @@
         "type": "Bounty",
         "method": "Mars/Tyana Pass (Defense)",
         "detail": "Mars/Tyana Pass (Defense), Rotation C",
-        "chance": "930.00%"
+        "chance": "862.00%"
       }
     ],
     "components": [
@@ -2921,6 +3171,171 @@
     "aura": "naramon"
   },
   {
+    "name": "Citrine Prime",
+    "slug": "citrine-prime",
+    "masteryReq": 0,
+    "description": "The crystalline citadel ascends. Citrine Prime captivates with refined radiance, her brilliant gems set within the finest gold filigree.",
+    "imageUrl": "https://cdn.warframestat.us/img/CitrinePrime.png",
+    "wikiUrl": "https://wiki.warframe.com/w/Citrine%2FPrime",
+    "health": 400,
+    "shield": 270,
+    "armor": 325,
+    "energy": 150,
+    "sprint": 1,
+    "abilities": [
+      {
+        "name": "Fractured Blast",
+        "description": "Slash and stagger enemies with a crystal blast that inflicts <DT_SLASH_COLOR>Slash Status. Enemies afflicted with this Status Effect have an increased chance of dropping Health and Energy Orbs."
+      },
+      {
+        "name": "Preserving Shell",
+        "description": "Citrine guards herself and nearby allies with a crystalline shell that gradually decays. Kills and assists increase the defensive power of the shell."
+      },
+      {
+        "name": "Prismatic Gem",
+        "description": "Deploy a gem that shoots prismatic beams. The gem targets enemies that are taking weapon damage from Citrine and her allies. Its beams inflict Heat, Cold, Toxin, and Electricity Status Effects. Status Chance and Status Duration increase for nearby allies."
+      },
+      {
+        "name": "Crystallize",
+        "description": "Citrine summons crystal fractals. The fractals rush forward, seeking enemies. Enemies touched by the fractals are paralyzed by crystalline growths. Hit the growths to deal Critical Damage."
+      }
+    ],
+    "passiveDescription": "Citrine grants nearby allies |BASE| health regeneration per second. Pick up a Health Orb to increase regeneration by |HPS|, up to a maximum of |MAX|.",
+    "isPrime": true,
+    "variantType": "Prime",
+    "variants": [
+      {
+        "name": "Citrine",
+        "slug": "citrine",
+        "type": "Base"
+      }
+    ],
+    "acquisition": [
+      {
+        "type": "Void Relic",
+        "method": "Void Fissure",
+        "detail": "Ottieni i componenti dalle Void Relics"
+      }
+    ],
+    "components": [
+      {
+        "name": "Blueprint",
+        "fullName": "Citrine Prime Blueprint",
+        "ducats": 100,
+        "tradable": true,
+        "relics": [
+          {
+            "relic": "Axi C14",
+            "era": "Axi",
+            "code": "C14",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 10,
+              "Intact": 2,
+              "Exceptional": 4,
+              "Flawless": 6
+            }
+          },
+          {
+            "relic": "Meso C11",
+            "era": "Meso",
+            "code": "C11",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 10,
+              "Intact": 2,
+              "Exceptional": 4,
+              "Flawless": 6
+            }
+          }
+        ]
+      },
+      {
+        "name": "Chassis",
+        "fullName": "Citrine Prime Chassis",
+        "ducats": 15,
+        "tradable": true,
+        "relics": [
+          {
+            "relic": "Neo C11",
+            "era": "Neo",
+            "code": "C11",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
+            "relic": "Neo R6",
+            "era": "Neo",
+            "code": "R6",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          }
+        ]
+      },
+      {
+        "name": "Neuroptics",
+        "fullName": "Citrine Prime Neuroptics",
+        "ducats": 100,
+        "tradable": true,
+        "relics": [
+          {
+            "relic": "Axi C12",
+            "era": "Axi",
+            "code": "C12",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 10,
+              "Intact": 2,
+              "Exceptional": 4,
+              "Flawless": 6
+            }
+          }
+        ]
+      },
+      {
+        "name": "Systems",
+        "fullName": "Citrine Prime Systems",
+        "ducats": 45,
+        "tradable": true,
+        "relics": [
+          {
+            "relic": "Lith S19",
+            "era": "Lith",
+            "code": "S19",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          }
+        ]
+      }
+    ],
+    "buildTime": 259200,
+    "buildPrice": 25000,
+    "vaulted": false,
+    "sex": "Female",
+    "introduced": "Update 44.0",
+    "polarities": [
+      "vazarin",
+      "madurai",
+      "naramon"
+    ],
+    "aura": "naramon"
+  },
+  {
     "name": "Cyte-09",
     "slug": "cyte-09",
     "masteryReq": 0,
@@ -2939,7 +3354,7 @@
       },
       {
         "name": "Resupply",
-        "description": "Throw two Elemental Ammo Packs that instantly refill the active weapon’s magazine, while granting the weapon an additional instance of the selected Elemental Damage and Status Effect. Reload clears the effect. Sniper Rifles gain extra damage.\n\nHold the ability to select the Elemental Damage type."
+        "description": "Throw two Elemental Ammo Packs that instantly refill the active weapon's magazine, while granting the weapon an additional instance of the selected Elemental Damage and Status Effect. Reload clears the effect. Sniper Rifles gain extra damage.\n\nHold the ability to select the Elemental Damage type."
       },
       {
         "name": "Evade",
@@ -3059,6 +3474,11 @@
         "type": "Market",
         "method": "Acquisto diretto",
         "detail": "275 Platinum"
+      },
+      {
+        "type": "Blueprint",
+        "method": "Market Blueprint",
+        "detail": "15000 Credits"
       }
     ],
     "components": [
@@ -3129,7 +3549,7 @@
       },
       {
         "name": "Final Verse",
-        "description": "Dante must compose two other Verses before his Final Verse.\n\nTRIUMPH: Two Light Verses cast in succession invigorate allies with a buff that increases Health and grants Overguard. Kills and assists briefly regenerate Overguard.<br>Dante must compose two other Verses before his Final Verse.\n\nTRAGEDY: Two Dark Verses cast in succession attack enemies. Damage Over Time from <DT_SLASH_COLOR>Slash, <DT_FIRE_COLOR>Heat and <DT_POISON_COLOR>Toxin Status Effects accumulates in a single blast.<br>Dante must compose two other Verses before his Final Verse.\n\nWORDWARDEN: A Light Verse followed by a Dark Verse supports allies with copies of Noctua. Noctua copies synchronize their attacks with their designated ally’s attacks.<br>Dante must compose two other Verses before his Final Verse.\n\nPAGEFLIGHT: A Dark Verse followed by a Light Verse summons Paragrimms that swoop at enemies, making them vulnerable to Status Chance and Status Damage, as well as drawing enemy attacks away from allies."
+        "description": "Dante must compose two other Verses before his Final Verse.\n\nTRIUMPH: Two Light Verses cast in succession invigorate allies with a buff that increases Health and grants Overguard. Kills and assists briefly regenerate Overguard.<br>Dante must compose two other Verses before his Final Verse.\n\nTRAGEDY: Two Dark Verses cast in succession attack enemies. Damage Over Time from <DT_SLASH_COLOR>Slash, <DT_FIRE_COLOR>Heat and <DT_POISON_COLOR>Toxin Status Effects accumulates in a single blast.<br>Dante must compose two other Verses before his Final Verse.\n\nWORDWARDEN: A Light Verse followed by a Dark Verse supports allies with copies of Noctua. Noctua copies synchronize their attacks with their designated ally's attacks.<br>Dante must compose two other Verses before his Final Verse.\n\nPAGEFLIGHT: A Dark Verse followed by a Light Verse summons Paragrimms that swoop at enemies, making them vulnerable to Status Chance and Status Damage, as well as drawing enemy attacks away from allies."
       }
     ],
     "passiveDescription": "Noctua scans targets, recording information for your Codex. Status Chance increases by |CHANCE|% on fully scanned targets.",
@@ -3146,7 +3566,7 @@
         "type": "Bounty",
         "method": "Deimos/Armatus (Disruption)",
         "detail": "Deimos/Armatus (Disruption), Rotation C",
-        "chance": "750.00%"
+        "chance": "682.00%"
       }
     ],
     "components": [
@@ -3380,6 +3800,18 @@
             }
           },
           {
+            "relic": "Meso E9",
+            "era": "Meso",
+            "code": "E9",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 10,
+              "Intact": 2,
+              "Exceptional": 4,
+              "Flawless": 6
+            }
+          },
+          {
             "relic": "Neo E1",
             "era": "Neo",
             "code": "E1",
@@ -3403,6 +3835,18 @@
             "relic": "Meso B10",
             "era": "Meso",
             "code": "B10",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
+            "relic": "Meso C16",
+            "era": "Meso",
+            "code": "C16",
             "rarity": "Uncommon",
             "chances": {
               "Radiant": 16.67,
@@ -3453,6 +3897,18 @@
               "Exceptional": 13,
               "Flawless": 17,
               "Radiant": 20
+            }
+          },
+          {
+            "relic": "Axi A27",
+            "era": "Axi",
+            "code": "A27",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
             }
           },
           {
@@ -3515,6 +3971,18 @@
             "relic": "Lith G1",
             "era": "Lith",
             "code": "G1",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          },
+          {
+            "relic": "Neo R7",
+            "era": "Neo",
+            "code": "R7",
             "rarity": "Uncommon",
             "chances": {
               "Intact": 11,
@@ -4227,7 +4695,266 @@
         "type": "Prime"
       }
     ],
-    "acquisition": [],
+    "acquisition": [
+      {
+        "type": "Bounty",
+        "method": "Mars/Gradivus (Caches)",
+        "detail": "Mars/Gradivus (Caches), Rotation B",
+        "chance": "1265.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Mercury/Neruda (Caches)",
+        "detail": "Mercury/Neruda (Caches), Rotation B",
+        "chance": "1265.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Mercury/Terminus (Caches)",
+        "detail": "Mercury/Terminus (Caches), Rotation B",
+        "chance": "1265.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Neptune/Cephalon Capture (Conclave)",
+        "detail": "Neptune/Cephalon Capture (Conclave), Rotation B",
+        "chance": "1265.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Saturn/Annihilation (Conclave)",
+        "detail": "Saturn/Annihilation (Conclave), Rotation B",
+        "chance": "1265.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Saturn/Cephalon Capture (Conclave)",
+        "detail": "Saturn/Cephalon Capture (Conclave), Rotation B",
+        "chance": "1265.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Saturn/Lunaro (Conclave)",
+        "detail": "Saturn/Lunaro (Conclave), Rotation B",
+        "chance": "1265.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Saturn/Team Annihilation (Conclave)",
+        "detail": "Saturn/Team Annihilation (Conclave), Rotation B",
+        "chance": "1265.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Saturn/Variant Annihilation (Conclave)",
+        "detail": "Saturn/Variant Annihilation (Conclave), Rotation B",
+        "chance": "1265.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Saturn/Variant Cephalon Capture (Conclave)",
+        "detail": "Saturn/Variant Cephalon Capture (Conclave), Rotation B",
+        "chance": "1265.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Saturn/Variant Team Annihilation (Conclave)",
+        "detail": "Saturn/Variant Team Annihilation (Conclave), Rotation B",
+        "chance": "1265.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Venus/Ishtar (Caches)",
+        "detail": "Venus/Ishtar (Caches), Rotation B",
+        "chance": "1265.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "The Icebind: Crested Frozen Chests",
+        "detail": "The Icebind: Crested Frozen Chests, Rotation B",
+        "chance": "100.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Demolisher Bailiff",
+        "detail": "Demolisher Bailiff",
+        "chance": "10000.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Demolisher Heavy Gunner",
+        "detail": "Demolisher Heavy Gunner",
+        "chance": "10000.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Demolisher Kuva Guardian",
+        "detail": "Demolisher Kuva Guardian",
+        "chance": "10000.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Demolisher Nox",
+        "detail": "Demolisher Nox",
+        "chance": "10000.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Kuva Fortress/Tamu (Disruption)",
+        "detail": "Kuva Fortress/Tamu (Disruption), Rotation A",
+        "chance": "10000.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Steel Meridian",
+        "detail": "Steel Meridian, General",
+        "chance": "10000.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Sorties",
+        "detail": "Sorties",
+        "chance": "1200.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Earth/Cetus (Level 15 - 25 Plague Star)",
+        "detail": "Earth/Cetus (Level 15 - 25 Plague Star), Rotation A",
+        "chance": "1228.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Hallowed Flame Endurance Caches",
+        "detail": "Hallowed Flame Endurance Caches, Rotation B",
+        "chance": "1265.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Hallowed Flame Mission Caches",
+        "detail": "Hallowed Flame Mission Caches, Rotation B",
+        "chance": "1265.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Venus/Orb Vallis (Level 30 - 50 Orb Vallis Bounty)",
+        "detail": "Venus/Orb Vallis (Level 30 - 50 Orb Vallis Bounty), Rotation C",
+        "chance": "1667.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Earth/Cetus (Level 30 - 50 Cetus Bounty)",
+        "detail": "Earth/Cetus (Level 30 - 50 Cetus Bounty), Rotation C",
+        "chance": "1702.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Duviri/Endless: Repeated Rewards (Hard)",
+        "detail": "Duviri/Endless: Repeated Rewards (Hard)",
+        "chance": "1726.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Void Surplus",
+        "detail": "Void Surplus",
+        "chance": "200.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Elite Sanctuary Onslaught",
+        "detail": "Elite Sanctuary Onslaught, Rotation A",
+        "chance": "251.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "The Icebind: Frozen Chests",
+        "detail": "The Icebind: Frozen Chests, Rotation B",
+        "chance": "3000.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Duviri/Endless: Tier 1 (Hard)",
+        "detail": "Duviri/Endless: Tier 1 (Hard)",
+        "chance": "443.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Duviri/Endless: Tier 3 (Hard)",
+        "detail": "Duviri/Endless: Tier 3 (Hard)",
+        "chance": "443.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Duviri/Endless: Tier 4 (Hard)",
+        "detail": "Duviri/Endless: Tier 4 (Hard)",
+        "chance": "443.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Deimos/Cambion Drift (Level 100 - 100 Cambion Drift Bounty)",
+        "detail": "Deimos/Cambion Drift (Level 100 - 100 Cambion Drift Bounty), Rotation A",
+        "chance": "444.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Deimos/Cambion Drift (Level 40 - 60 Cambion Drift Bounty)",
+        "detail": "Deimos/Cambion Drift (Level 40 - 60 Cambion Drift Bounty), Rotation A",
+        "chance": "444.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Earth/Cetus (Level 100 - 100 Cetus Bounty)",
+        "detail": "Earth/Cetus (Level 100 - 100 Cetus Bounty), Rotation A",
+        "chance": "473.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Earth/Cetus (Level 40 - 60 Cetus Bounty)",
+        "detail": "Earth/Cetus (Level 40 - 60 Cetus Bounty), Rotation A",
+        "chance": "473.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Venus/Orb Vallis (Level 10 - 30 Orb Vallis Bounty)",
+        "detail": "Venus/Orb Vallis (Level 10 - 30 Orb Vallis Bounty), Rotation C",
+        "chance": "1324.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Deimos/Formido (Caches)",
+        "detail": "Deimos/Formido (Caches), Rotation A",
+        "chance": "1429.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Eris Mortem/Candiru (Caches)",
+        "detail": "Eris Mortem/Candiru (Caches), Rotation A",
+        "chance": "1667.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Eris Mortem/Lepis (Caches)",
+        "detail": "Eris Mortem/Lepis (Caches), Rotation A",
+        "chance": "1667.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Eris Mortem/Naeglar (Caches)",
+        "detail": "Eris Mortem/Naeglar (Caches), Rotation A",
+        "chance": "1667.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Eris Mortem/Psoro (Caches)",
+        "detail": "Eris Mortem/Psoro (Caches), Rotation A",
+        "chance": "1667.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Eris Mortem/Viver (Caches)",
+        "detail": "Eris Mortem/Viver (Caches), Rotation A",
+        "chance": "1667.00%"
+      }
+    ],
     "components": [
       {
         "name": "Alloy Plate",
@@ -4248,7 +4975,65 @@
         "fullName": "Excalibur Umbra Kuva",
         "ducats": null,
         "tradable": false,
-        "relics": []
+        "relics": [
+          {
+            "relic": "Requiem I",
+            "era": "Requiem",
+            "code": "I",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
+            "relic": "Requiem II",
+            "era": "Requiem",
+            "code": "II",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
+            "relic": "Requiem III",
+            "era": "Requiem",
+            "code": "III",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
+            "relic": "Requiem IV",
+            "era": "Requiem",
+            "code": "IV",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
+            "relic": "Requiem undefined",
+            "era": "Requiem",
+            "code": "undefined",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 25.33
+            }
+          }
+        ]
       },
       {
         "name": "Nano Spores",
@@ -4363,7 +5148,7 @@
     "name": "Frost",
     "slug": "frost",
     "masteryReq": 0,
-    "description": "When Frost steps onto the battlefield, enemies experience a chill. Frost’s attacks control crowds, protect objectives, and increase survivability. Wield the biting cold.",
+    "description": "When Frost steps onto the battlefield, enemies experience a chill. Frost's attacks control crowds, protect objectives, and increase survivability. Wield the biting cold.",
     "imageUrl": "https://cdn.warframestat.us/img/Frost.png",
     "wikiUrl": "https://wiki.warframe.com/w/Frost",
     "health": 270,
@@ -4513,6 +5298,18 @@
         "tradable": true,
         "relics": [
           {
+            "relic": "Axi F6",
+            "era": "Axi",
+            "code": "F6",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 10,
+              "Intact": 2,
+              "Exceptional": 4,
+              "Flawless": 6
+            }
+          },
+          {
             "relic": "Meso F2",
             "era": "Meso",
             "code": "F2",
@@ -4593,6 +5390,18 @@
             }
           },
           {
+            "relic": "Neo A26",
+            "era": "Neo",
+            "code": "A26",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
             "relic": "Neo B8",
             "era": "Neo",
             "code": "B8",
@@ -4637,6 +5446,18 @@
             }
           },
           {
+            "relic": "Axi S22",
+            "era": "Axi",
+            "code": "S22",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
             "relic": "Neo E1",
             "era": "Neo",
             "code": "E1",
@@ -4656,6 +5477,18 @@
         "ducats": 45,
         "tradable": true,
         "relics": [
+          {
+            "relic": "Axi B13",
+            "era": "Axi",
+            "code": "B13",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          },
           {
             "relic": "Lith G2",
             "era": "Lith",
@@ -5284,6 +6117,150 @@
       },
       {
         "type": "Bounty",
+        "method": "The Icebind: Crested Frozen Chests",
+        "detail": "The Icebind: Crested Frozen Chests, Rotation B",
+        "chance": "100.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Demolisher Bailiff",
+        "detail": "Demolisher Bailiff",
+        "chance": "10000.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Demolisher Heavy Gunner",
+        "detail": "Demolisher Heavy Gunner",
+        "chance": "10000.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Demolisher Kuva Guardian",
+        "detail": "Demolisher Kuva Guardian",
+        "chance": "10000.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Demolisher Nox",
+        "detail": "Demolisher Nox",
+        "chance": "10000.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Kuva Fortress/Tamu (Disruption)",
+        "detail": "Kuva Fortress/Tamu (Disruption), Rotation A",
+        "chance": "10000.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Steel Meridian",
+        "detail": "Steel Meridian, General",
+        "chance": "10000.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Sorties",
+        "detail": "Sorties",
+        "chance": "1200.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Earth/Cetus (Level 15 - 25 Plague Star)",
+        "detail": "Earth/Cetus (Level 15 - 25 Plague Star), Rotation A",
+        "chance": "1228.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Hallowed Flame Endurance Caches",
+        "detail": "Hallowed Flame Endurance Caches, Rotation B",
+        "chance": "1265.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Hallowed Flame Mission Caches",
+        "detail": "Hallowed Flame Mission Caches, Rotation B",
+        "chance": "1265.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Venus/Orb Vallis (Level 30 - 50 Orb Vallis Bounty)",
+        "detail": "Venus/Orb Vallis (Level 30 - 50 Orb Vallis Bounty), Rotation C",
+        "chance": "1667.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Earth/Cetus (Level 30 - 50 Cetus Bounty)",
+        "detail": "Earth/Cetus (Level 30 - 50 Cetus Bounty), Rotation C",
+        "chance": "1702.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Duviri/Endless: Repeated Rewards (Hard)",
+        "detail": "Duviri/Endless: Repeated Rewards (Hard)",
+        "chance": "1726.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Void Surplus",
+        "detail": "Void Surplus",
+        "chance": "200.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Elite Sanctuary Onslaught",
+        "detail": "Elite Sanctuary Onslaught, Rotation A",
+        "chance": "251.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "The Icebind: Frozen Chests",
+        "detail": "The Icebind: Frozen Chests, Rotation B",
+        "chance": "3000.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Duviri/Endless: Tier 1 (Hard)",
+        "detail": "Duviri/Endless: Tier 1 (Hard)",
+        "chance": "443.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Duviri/Endless: Tier 3 (Hard)",
+        "detail": "Duviri/Endless: Tier 3 (Hard)",
+        "chance": "443.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Duviri/Endless: Tier 4 (Hard)",
+        "detail": "Duviri/Endless: Tier 4 (Hard)",
+        "chance": "443.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Deimos/Cambion Drift (Level 100 - 100 Cambion Drift Bounty)",
+        "detail": "Deimos/Cambion Drift (Level 100 - 100 Cambion Drift Bounty), Rotation A",
+        "chance": "444.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Deimos/Cambion Drift (Level 40 - 60 Cambion Drift Bounty)",
+        "detail": "Deimos/Cambion Drift (Level 40 - 60 Cambion Drift Bounty), Rotation A",
+        "chance": "444.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Earth/Cetus (Level 100 - 100 Cetus Bounty)",
+        "detail": "Earth/Cetus (Level 100 - 100 Cetus Bounty), Rotation A",
+        "chance": "473.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Earth/Cetus (Level 40 - 60 Cetus Bounty)",
+        "detail": "Earth/Cetus (Level 40 - 60 Cetus Bounty), Rotation A",
+        "chance": "473.00%"
+      },
+      {
+        "type": "Bounty",
         "method": "Venus/Orb Vallis (Level 20 - 40 Orb Vallis Bounty)",
         "detail": "Venus/Orb Vallis (Level 20 - 40 Orb Vallis Bounty), Rotation A",
         "chance": "1059.00%"
@@ -5315,7 +6292,65 @@
         "fullName": "Garuda Kuva",
         "ducats": null,
         "tradable": false,
-        "relics": []
+        "relics": [
+          {
+            "relic": "Requiem I",
+            "era": "Requiem",
+            "code": "I",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
+            "relic": "Requiem II",
+            "era": "Requiem",
+            "code": "II",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
+            "relic": "Requiem III",
+            "era": "Requiem",
+            "code": "III",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
+            "relic": "Requiem IV",
+            "era": "Requiem",
+            "code": "IV",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
+            "relic": "Requiem undefined",
+            "era": "Requiem",
+            "code": "undefined",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 25.33
+            }
+          }
+        ]
       },
       {
         "name": "Neuroptics",
@@ -5815,7 +6850,7 @@
         "type": "Bounty",
         "method": "Sedna/Kappa (Disruption)",
         "detail": "Sedna/Kappa (Disruption), Rotation C",
-        "chance": "784.00%"
+        "chance": "712.00%"
       }
     ],
     "components": [
@@ -6351,7 +7386,7 @@
       },
       {
         "name": "Regurgitate",
-        "description": "Violently puke out a bile soaked enemy from Grendel's gut, turning the consumed into a toxic projectile. Nearby enemies are slowed and have their armor dissolved by the bile."
+        "description": "Violently puke out a bile soaked enemy from Grendel's gut, turning the consumed into a toxic projectile that does bonus damage based on the enemy's Max Health. Nearby enemies are slowed and have their armor dissolved by the bile."
       }
     ],
     "passiveDescription": "Each enemy consumed grants |ARMOUR| bonus armor.",
@@ -6445,7 +7480,7 @@
       },
       {
         "name": "Regurgitate",
-        "description": "Violently puke out a bile soaked enemy from Grendel's gut, turning the consumed into a toxic projectile. Nearby enemies are slowed and have their armor dissolved by the bile."
+        "description": "Violently puke out a bile soaked enemy from Grendel's gut, turning the consumed into a toxic projectile that does bonus damage based on the enemy's Max Health. Nearby enemies are slowed and have their armor dissolved by the bile."
       }
     ],
     "passiveDescription": "Each enemy consumed grants |ARMOUR| bonus armor.",
@@ -6925,9 +7960,33 @@
         "tradable": true,
         "relics": [
           {
+            "relic": "Axi S21",
+            "era": "Axi",
+            "code": "S21",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          },
+          {
             "relic": "Lith Q3",
             "era": "Lith",
             "code": "Q3",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          },
+          {
+            "relic": "Neo C12",
+            "era": "Neo",
+            "code": "C12",
             "rarity": "Uncommon",
             "chances": {
               "Intact": 11,
@@ -6957,9 +8016,33 @@
         "tradable": true,
         "relics": [
           {
+            "relic": "Axi K14",
+            "era": "Axi",
+            "code": "K14",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          },
+          {
             "relic": "Axi T13",
             "era": "Axi",
             "code": "T13",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          },
+          {
+            "relic": "Lith A13",
+            "era": "Lith",
+            "code": "A13",
             "rarity": "Uncommon",
             "chances": {
               "Intact": 11,
@@ -6987,6 +8070,18 @@
               "Exceptional": 4,
               "Flawless": 6
             }
+          },
+          {
+            "relic": "Lith G15",
+            "era": "Lith",
+            "code": "G15",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 10,
+              "Intact": 2,
+              "Exceptional": 4,
+              "Flawless": 6
+            }
           }
         ]
       },
@@ -6996,6 +8091,18 @@
         "ducats": 15,
         "tradable": true,
         "relics": [
+          {
+            "relic": "Meso D10",
+            "era": "Meso",
+            "code": "D10",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
           {
             "relic": "Meso E7",
             "era": "Meso",
@@ -7024,6 +8131,18 @@
             "relic": "Meso Y2",
             "era": "Meso",
             "code": "Y2",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
+            "relic": "Neo K10",
+            "era": "Neo",
+            "code": "K10",
             "rarity": "Uncommon",
             "chances": {
               "Radiant": 16.67,
@@ -7069,11 +8188,11 @@
       },
       {
         "name": "Thurible",
-        "description": "Channel Harrow's energy into the Thurible to generate a buff. Once finished, kill enemies to bestow nearby allies with bursts of energy. The more energy channeled the greater the reward for each kill. Headshots produce extra energy."
+        "description": "Channel Harrow's energy into the Thurible to generate a buff. Once finished, kill enemies to bestow nearby allies with bursts of energy. The more energy channeled the greater the reward for each kill. Weak Point kills produce extra energy."
       },
       {
         "name": "Covenant",
-        "description": "Protect nearby allies with an energy force that absorbs all damage and converts it to a Critical Chance bonus for all those under the Covenant. Headshots are amplified even further."
+        "description": "Protect nearby allies with an energy force that absorbs all damage and converts it to a Critical Chance bonus for all those under the Covenant. Weak Point hits are amplified even further."
       }
     ],
     "passiveDescription": "Overshield capacity doubled.\nStart missions at maximum energy.",
@@ -7106,9 +8225,153 @@
       },
       {
         "type": "Bounty",
+        "method": "The Icebind: Crested Frozen Chests",
+        "detail": "The Icebind: Crested Frozen Chests, Rotation B",
+        "chance": "100.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Demolisher Bailiff",
+        "detail": "Demolisher Bailiff",
+        "chance": "10000.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Demolisher Heavy Gunner",
+        "detail": "Demolisher Heavy Gunner",
+        "chance": "10000.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Demolisher Kuva Guardian",
+        "detail": "Demolisher Kuva Guardian",
+        "chance": "10000.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Demolisher Nox",
+        "detail": "Demolisher Nox",
+        "chance": "10000.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Kuva Fortress/Tamu (Disruption)",
+        "detail": "Kuva Fortress/Tamu (Disruption), Rotation A",
+        "chance": "10000.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Steel Meridian",
+        "detail": "Steel Meridian, General",
+        "chance": "10000.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Sorties",
+        "detail": "Sorties",
+        "chance": "1200.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Earth/Cetus (Level 15 - 25 Plague Star)",
+        "detail": "Earth/Cetus (Level 15 - 25 Plague Star), Rotation A",
+        "chance": "1228.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Hallowed Flame Endurance Caches",
+        "detail": "Hallowed Flame Endurance Caches, Rotation B",
+        "chance": "1265.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Hallowed Flame Mission Caches",
+        "detail": "Hallowed Flame Mission Caches, Rotation B",
+        "chance": "1265.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Venus/Orb Vallis (Level 30 - 50 Orb Vallis Bounty)",
+        "detail": "Venus/Orb Vallis (Level 30 - 50 Orb Vallis Bounty), Rotation C",
+        "chance": "1667.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Earth/Cetus (Level 30 - 50 Cetus Bounty)",
+        "detail": "Earth/Cetus (Level 30 - 50 Cetus Bounty), Rotation C",
+        "chance": "1702.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Duviri/Endless: Repeated Rewards (Hard)",
+        "detail": "Duviri/Endless: Repeated Rewards (Hard)",
+        "chance": "1726.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Void Surplus",
+        "detail": "Void Surplus",
+        "chance": "200.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Elite Sanctuary Onslaught",
+        "detail": "Elite Sanctuary Onslaught, Rotation A",
+        "chance": "251.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "The Icebind: Frozen Chests",
+        "detail": "The Icebind: Frozen Chests, Rotation B",
+        "chance": "3000.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Duviri/Endless: Tier 1 (Hard)",
+        "detail": "Duviri/Endless: Tier 1 (Hard)",
+        "chance": "443.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Duviri/Endless: Tier 3 (Hard)",
+        "detail": "Duviri/Endless: Tier 3 (Hard)",
+        "chance": "443.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Duviri/Endless: Tier 4 (Hard)",
+        "detail": "Duviri/Endless: Tier 4 (Hard)",
+        "chance": "443.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Deimos/Cambion Drift (Level 100 - 100 Cambion Drift Bounty)",
+        "detail": "Deimos/Cambion Drift (Level 100 - 100 Cambion Drift Bounty), Rotation A",
+        "chance": "444.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Deimos/Cambion Drift (Level 40 - 60 Cambion Drift Bounty)",
+        "detail": "Deimos/Cambion Drift (Level 40 - 60 Cambion Drift Bounty), Rotation A",
+        "chance": "444.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Earth/Cetus (Level 100 - 100 Cetus Bounty)",
+        "detail": "Earth/Cetus (Level 100 - 100 Cetus Bounty), Rotation A",
+        "chance": "473.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Earth/Cetus (Level 40 - 60 Cetus Bounty)",
+        "detail": "Earth/Cetus (Level 40 - 60 Cetus Bounty), Rotation A",
+        "chance": "473.00%"
+      },
+      {
+        "type": "Bounty",
         "method": "Kuva Fortress/Taveuni (Survival)",
         "detail": "Kuva Fortress/Taveuni (Survival), Rotation C",
-        "chance": "1200.00%"
+        "chance": "1111.00%"
       },
       {
         "type": "Bounty",
@@ -7120,7 +8383,7 @@
         "type": "Bounty",
         "method": "Neptune/Yursa (Defection)",
         "detail": "Neptune/Yursa (Defection), Rotation C",
-        "chance": "1500.00%"
+        "chance": "1364.00%"
       },
       {
         "type": "Bounty",
@@ -7155,7 +8418,65 @@
         "fullName": "Harrow Kuva",
         "ducats": null,
         "tradable": false,
-        "relics": []
+        "relics": [
+          {
+            "relic": "Requiem I",
+            "era": "Requiem",
+            "code": "I",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
+            "relic": "Requiem II",
+            "era": "Requiem",
+            "code": "II",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
+            "relic": "Requiem III",
+            "era": "Requiem",
+            "code": "III",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
+            "relic": "Requiem IV",
+            "era": "Requiem",
+            "code": "IV",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
+            "relic": "Requiem undefined",
+            "era": "Requiem",
+            "code": "undefined",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 25.33
+            }
+          }
+        ]
       },
       {
         "name": "Neuroptics",
@@ -7206,11 +8527,11 @@
       },
       {
         "name": "Thurible",
-        "description": "Channel Harrow's energy into the Thurible to generate a buff. Once finished, kill enemies to bestow nearby allies with bursts of energy. The more energy channeled the greater the reward for each kill. Headshots produce extra energy."
+        "description": "Channel Harrow's energy into the Thurible to generate a buff. Once finished, kill enemies to bestow nearby allies with bursts of energy. The more energy channeled the greater the reward for each kill. Weak Point kills produce extra energy."
       },
       {
         "name": "Covenant",
-        "description": "Protect nearby allies with an energy force that absorbs all damage and converts it to a Critical Chance bonus for all those under the Covenant. Headshots are amplified even further."
+        "description": "Protect nearby allies with an energy force that absorbs all damage and converts it to a Critical Chance bonus for all those under the Covenant. Weak Point hits are amplified even further."
       }
     ],
     "passiveDescription": "Overshield capacity doubled.\nStart missions at maximum energy.",
@@ -7640,7 +8961,7 @@
     "name": "Hildryn",
     "slug": "hildryn",
     "masteryReq": 0,
-    "description": "Strength is Hildryn’s virtue. Her unique high-damage abilities are powered by her Shields, which can be recharged with Energy. Hildryn proves that a strong offense is a good defense.",
+    "description": "Strength is Hildryn's virtue. Her unique high-damage abilities are powered by her Shields, which can be recharged with Energy. Hildryn proves that a strong offense is a good defense.",
     "imageUrl": "https://cdn.warframestat.us/img/IronFrame.png",
     "wikiUrl": "https://wiki.warframe.com/w/Hildryn",
     "health": 180,
@@ -8172,8 +9493,8 @@
     "description": "Hydroid summons the power of the ocean depths. He provides crowd control with aqueous attacks. His enemies will meet a watery demise.",
     "imageUrl": "https://cdn.warframestat.us/img/Hydroid.png",
     "wikiUrl": "https://wiki.warframe.com/w/Hydroid",
-    "health": 270,
-    "shield": 365,
+    "health": 365,
+    "shield": 270,
     "armor": 240,
     "energy": 140,
     "sprint": 1.05,
@@ -8274,11 +9595,11 @@
     "name": "Hydroid Prime",
     "slug": "hydroid-prime",
     "masteryReq": 0,
-    "description": "Command the ocean’s fury with this king of gold and silver. Featuring altered mod polarities for greater customization.",
+    "description": "Command the ocean's fury with this king of gold and silver. Featuring altered mod polarities for greater customization.",
     "imageUrl": "https://cdn.warframestat.us/img/HydroidPrime.png",
     "wikiUrl": "https://wiki.warframe.com/w/Hydroid%2FPrime",
-    "health": 270,
-    "shield": 550,
+    "health": 550,
+    "shield": 270,
     "armor": 290,
     "energy": 175,
     "sprint": 1.05,
@@ -8349,6 +9670,18 @@
             }
           },
           {
+            "relic": "Meso E8",
+            "era": "Meso",
+            "code": "E8",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          },
+          {
             "relic": "Meso N5",
             "era": "Meso",
             "code": "N5",
@@ -8408,6 +9741,18 @@
             "relic": "Axi C4",
             "era": "Axi",
             "code": "C4",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
+            "relic": "Axi N14",
+            "era": "Axi",
+            "code": "N14",
             "rarity": "Uncommon",
             "chances": {
               "Radiant": 16.67,
@@ -8543,6 +9888,18 @@
               "Flawless": 17,
               "Radiant": 20
             }
+          },
+          {
+            "relic": "Neo N25",
+            "era": "Neo",
+            "code": "N25",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
           }
         ]
       },
@@ -8604,6 +9961,18 @@
             "relic": "Neo H3",
             "era": "Neo",
             "code": "H3",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 10,
+              "Intact": 2,
+              "Exceptional": 4,
+              "Flawless": 6
+            }
+          },
+          {
+            "relic": "Neo H5",
+            "era": "Neo",
+            "code": "H5",
             "rarity": "Uncommon",
             "chances": {
               "Radiant": 10,
@@ -9228,14 +10597,14 @@
       },
       {
         "type": "Bounty",
-        "method": "Eris/Cyath (Spy)",
-        "detail": "Eris/Cyath (Spy), Rotation C",
+        "method": "Eris Mortem/Cyath (Spy)",
+        "detail": "Eris Mortem/Cyath (Spy), Rotation C",
         "chance": "2256.00%"
       },
       {
         "type": "Bounty",
-        "method": "Eris/Gnathos (Spy)",
-        "detail": "Eris/Gnathos (Spy), Rotation C",
+        "method": "Eris Mortem/Gnathos (Spy)",
+        "detail": "Eris Mortem/Gnathos (Spy), Rotation C",
         "chance": "2256.00%"
       },
       {
@@ -9449,6 +10818,18 @@
             }
           },
           {
+            "relic": "Lith B12",
+            "era": "Lith",
+            "code": "B12",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          },
+          {
             "relic": "Lith B8",
             "era": "Lith",
             "code": "B8",
@@ -9520,6 +10901,18 @@
             "relic": "Lith I1",
             "era": "Lith",
             "code": "I1",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 10,
+              "Intact": 2,
+              "Exceptional": 4,
+              "Flawless": 6
+            }
+          },
+          {
+            "relic": "Meso I3",
+            "era": "Meso",
+            "code": "I3",
             "rarity": "Uncommon",
             "chances": {
               "Radiant": 10,
@@ -9657,6 +11050,18 @@
             }
           },
           {
+            "relic": "Neo O4",
+            "era": "Neo",
+            "code": "O4",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
             "relic": "Neo T4",
             "era": "Neo",
             "code": "T4",
@@ -9740,6 +11145,18 @@
             "relic": "Meso P2",
             "era": "Meso",
             "code": "P2",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          },
+          {
+            "relic": "Meso V16",
+            "era": "Meso",
+            "code": "V16",
             "rarity": "Uncommon",
             "chances": {
               "Intact": 11,
@@ -10431,7 +11848,7 @@
     "abilities": [
       {
         "name": "Wrathful Advance",
-        "description": "(TAP) Kullervo charges a Heavy Attack, then teleports to his target and strikes. His rage-filled focus temporarily increases his Melee Critical Chance.\n(HOLD) Teleport to any marked location."
+        "description": "(TAP) Kullervo charges a Heavy Attack, then teleports to his target and strikes. His rage-filled focus temporarily increases his Melee Critical Chance.\n(HOLD) Teleport to any marked location. Teleport near an enemy to strike with a Heavy Attack."
       },
       {
         "name": "Recompense",
@@ -10449,7 +11866,13 @@
     "passiveDescription": "Kullervo boasts +|EFFICIENCY|% Heavy Attack Efficiency and +|WINDUP|% Heavy Attack Wind Up Speed on all melee weapons.",
     "isPrime": false,
     "variantType": null,
-    "variants": [],
+    "variants": [
+      {
+        "name": "Kullervo Prime",
+        "slug": "kullervo-prime",
+        "type": "Prime"
+      }
+    ],
     "acquisition": [
       {
         "type": "Market",
@@ -10499,6 +11922,146 @@
     "vaulted": false,
     "sex": "Male",
     "introduced": "Update 33.5",
+    "polarities": [
+      "madurai",
+      "madurai"
+    ],
+    "aura": "naramon"
+  },
+  {
+    "name": "Kullervo Prime",
+    "slug": "kullervo-prime",
+    "masteryReq": 0,
+    "description": "The golden promise of Kullervo's origin was cruelly undercut by his treacherous fate. Restore his dignity, and guide him to a new, better destiny.",
+    "imageUrl": "https://cdn.warframestat.us/img/KullervoPrime.png",
+    "wikiUrl": "https://wiki.warframe.com/w/Kullervo%2FPrime",
+    "health": 1005,
+    "shield": 0,
+    "armor": 625,
+    "energy": 200,
+    "sprint": 1.1,
+    "abilities": [
+      {
+        "name": "Wrathful Advance",
+        "description": "(TAP) Kullervo charges a Heavy Attack, then teleports to his target and strikes. His rage-filled focus temporarily increases his Melee Critical Chance.\n(HOLD) Teleport to any marked location. Teleport near an enemy to strike with a Heavy Attack."
+      },
+      {
+        "name": "Recompense",
+        "description": "Kullervo surrounds himself with daggers. Each dagger that strikes an enemy restores his health, but each dagger that misses an enemy strikes Kullervo, dealing a bit of damage. When Kullervo has max Health, he receives Overguard from struck enemies."
+      },
+      {
+        "name": "Collective Curse",
+        "description": "Kullervo sends forth a curse that binds enemies. When a cursed enemy takes damage from him, every other cursed enemy also suffers a portion of that damage."
+      },
+      {
+        "name": "Storm Of Ukko",
+        "description": "The Void answers Kullervo's invocation with a storm of daggers that rain down upon his enemies."
+      }
+    ],
+    "passiveDescription": "Kullervo boasts +|EFFICIENCY|% Heavy Attack Efficiency and +|WINDUP|% Heavy Attack Wind Up Speed on all melee weapons.",
+    "isPrime": true,
+    "variantType": "Prime",
+    "variants": [
+      {
+        "name": "Kullervo",
+        "slug": "kullervo",
+        "type": "Base"
+      }
+    ],
+    "acquisition": [
+      {
+        "type": "Void Relic",
+        "method": "Void Fissure",
+        "detail": "Ottieni i componenti dalle Void Relics"
+      }
+    ],
+    "components": [
+      {
+        "name": "Blueprint",
+        "fullName": "Kullervo Prime Blueprint",
+        "ducats": 15,
+        "tradable": true,
+        "relics": [
+          {
+            "relic": "Neo A17",
+            "era": "Neo",
+            "code": "A17",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          }
+        ]
+      },
+      {
+        "name": "Chassis",
+        "fullName": "Kullervo Prime Chassis",
+        "ducats": 45,
+        "tradable": true,
+        "relics": [
+          {
+            "relic": "Lith A14",
+            "era": "Lith",
+            "code": "A14",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          }
+        ]
+      },
+      {
+        "name": "Neuroptics",
+        "fullName": "Kullervo Prime Neuroptics",
+        "ducats": 100,
+        "tradable": true,
+        "relics": [
+          {
+            "relic": "Axi K14",
+            "era": "Axi",
+            "code": "K14",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 10,
+              "Intact": 2,
+              "Exceptional": 4,
+              "Flawless": 6
+            }
+          }
+        ]
+      },
+      {
+        "name": "Systems",
+        "fullName": "Kullervo Prime Systems",
+        "ducats": 45,
+        "tradable": true,
+        "relics": [
+          {
+            "relic": "Meso S16",
+            "era": "Meso",
+            "code": "S16",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          }
+        ]
+      }
+    ],
+    "buildTime": 259200,
+    "buildPrice": 25000,
+    "vaulted": false,
+    "sex": "Male",
+    "introduced": "Update 45",
     "polarities": [
       "madurai",
       "madurai"
@@ -10696,6 +12259,18 @@
             }
           },
           {
+            "relic": "Meso V17",
+            "era": "Meso",
+            "code": "V17",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          },
+          {
             "relic": "Neo A16",
             "era": "Neo",
             "code": "A16",
@@ -10755,6 +12330,18 @@
             "relic": "Lith T14",
             "era": "Lith",
             "code": "T14",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
+            "relic": "Meso C11",
+            "era": "Meso",
+            "code": "C11",
             "rarity": "Uncommon",
             "chances": {
               "Radiant": 16.67,
@@ -10830,6 +12417,18 @@
               "Flawless": 17,
               "Radiant": 20
             }
+          },
+          {
+            "relic": "Neo V13",
+            "era": "Neo",
+            "code": "V13",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
           }
         ]
       },
@@ -10855,6 +12454,18 @@
             "relic": "Lith L7",
             "era": "Lith",
             "code": "L7",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 10,
+              "Intact": 2,
+              "Exceptional": 4,
+              "Flawless": 6
+            }
+          },
+          {
+            "relic": "Lith L8",
+            "era": "Lith",
+            "code": "L8",
             "rarity": "Uncommon",
             "chances": {
               "Radiant": 10,
@@ -10904,7 +12515,7 @@
     ],
     "buildTime": 259200,
     "buildPrice": 25000,
-    "vaulted": false,
+    "vaulted": true,
     "sex": "Male",
     "introduced": "Hotfix 38.0.10",
     "polarities": [
@@ -11597,6 +13208,18 @@
             }
           },
           {
+            "relic": "Neo A26",
+            "era": "Neo",
+            "code": "A26",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
             "relic": "Neo V8",
             "era": "Neo",
             "code": "V8",
@@ -11639,6 +13262,18 @@
               "Flawless": 17,
               "Radiant": 20
             }
+          },
+          {
+            "relic": "Neo D11",
+            "era": "Neo",
+            "code": "D11",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
           }
         ]
       },
@@ -11648,6 +13283,18 @@
         "ducats": 15,
         "tradable": true,
         "relics": [
+          {
+            "relic": "Lith O8",
+            "era": "Lith",
+            "code": "O8",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
           {
             "relic": "Meso O3",
             "era": "Meso",
@@ -11696,6 +13343,18 @@
             "relic": "Axi L4",
             "era": "Axi",
             "code": "L4",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 10,
+              "Intact": 2,
+              "Exceptional": 4,
+              "Flawless": 6
+            }
+          },
+          {
+            "relic": "Neo L9",
+            "era": "Neo",
+            "code": "L9",
             "rarity": "Uncommon",
             "chances": {
               "Radiant": 10,
@@ -11886,6 +13545,18 @@
             }
           },
           {
+            "relic": "Lith M11",
+            "era": "Lith",
+            "code": "M11",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 10,
+              "Intact": 2,
+              "Exceptional": 4,
+              "Flawless": 6
+            }
+          },
+          {
             "relic": "Lith M2",
             "era": "Lith",
             "code": "M2",
@@ -11929,6 +13600,18 @@
         "ducats": 45,
         "tradable": true,
         "relics": [
+          {
+            "relic": "Axi A27",
+            "era": "Axi",
+            "code": "A27",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          },
           {
             "relic": "Meso B1",
             "era": "Meso",
@@ -12022,6 +13705,18 @@
             }
           },
           {
+            "relic": "Lith V20",
+            "era": "Lith",
+            "code": "V20",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
             "relic": "Neo N9",
             "era": "Neo",
             "code": "N9",
@@ -12069,6 +13764,18 @@
             "relic": "Lith L4",
             "era": "Lith",
             "code": "L4",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
+            "relic": "Lith M12",
+            "era": "Lith",
+            "code": "M12",
             "rarity": "Uncommon",
             "chances": {
               "Radiant": 16.67,
@@ -12149,6 +13856,11 @@
         "type": "Market",
         "method": "Acquisto diretto",
         "detail": "325 Platinum"
+      },
+      {
+        "type": "Blueprint",
+        "method": "Market Blueprint",
+        "detail": "30000 Credits"
       },
       {
         "type": "Bounty",
@@ -12325,6 +14037,18 @@
             }
           },
           {
+            "relic": "Neo L9",
+            "era": "Neo",
+            "code": "L9",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          },
+          {
             "relic": "Neo Z2",
             "era": "Neo",
             "code": "Z2",
@@ -12356,6 +14080,18 @@
         "ducats": 15,
         "tradable": true,
         "relics": [
+          {
+            "relic": "Axi B13",
+            "era": "Axi",
+            "code": "B13",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
           {
             "relic": "Axi H4",
             "era": "Axi",
@@ -12497,6 +14233,18 @@
             }
           },
           {
+            "relic": "Lith M12",
+            "era": "Lith",
+            "code": "M12",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 10,
+              "Intact": 2,
+              "Exceptional": 4,
+              "Flawless": 6
+            }
+          },
+          {
             "relic": "Lith M3",
             "era": "Lith",
             "code": "M3",
@@ -12589,6 +14337,18 @@
             }
           },
           {
+            "relic": "Lith O8",
+            "era": "Lith",
+            "code": "O8",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          },
+          {
             "relic": "Neo H3",
             "era": "Neo",
             "code": "H3",
@@ -12663,6 +14423,209 @@
         "detail": "275 Platinum"
       },
       {
+        "type": "Blueprint",
+        "method": "Market Blueprint",
+        "detail": "35000 Credits"
+      },
+      {
+        "type": "Bounty",
+        "method": "Neptune/Cephalon Capture (Conclave)",
+        "detail": "Neptune/Cephalon Capture (Conclave), Rotation B",
+        "chance": "25.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Saturn/Annihilation (Conclave)",
+        "detail": "Saturn/Annihilation (Conclave), Rotation B",
+        "chance": "25.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Saturn/Cephalon Capture (Conclave)",
+        "detail": "Saturn/Cephalon Capture (Conclave), Rotation B",
+        "chance": "25.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Saturn/Lunaro (Conclave)",
+        "detail": "Saturn/Lunaro (Conclave), Rotation B",
+        "chance": "25.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Saturn/Team Annihilation (Conclave)",
+        "detail": "Saturn/Team Annihilation (Conclave), Rotation B",
+        "chance": "25.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Saturn/Variant Annihilation (Conclave)",
+        "detail": "Saturn/Variant Annihilation (Conclave), Rotation B",
+        "chance": "25.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Saturn/Variant Cephalon Capture (Conclave)",
+        "detail": "Saturn/Variant Cephalon Capture (Conclave), Rotation B",
+        "chance": "25.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Saturn/Variant Team Annihilation (Conclave)",
+        "detail": "Saturn/Variant Team Annihilation (Conclave), Rotation B",
+        "chance": "25.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Mars/Gradivus (Caches)",
+        "detail": "Mars/Gradivus (Caches), Rotation C",
+        "chance": "67.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Mercury/Neruda (Caches)",
+        "detail": "Mercury/Neruda (Caches), Rotation C",
+        "chance": "67.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Mercury/Terminus (Caches)",
+        "detail": "Mercury/Terminus (Caches), Rotation C",
+        "chance": "67.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Venus/Ishtar (Caches)",
+        "detail": "Venus/Ishtar (Caches), Rotation C",
+        "chance": "67.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Ceres/Ker (Caches)",
+        "detail": "Ceres/Ker (Caches), Rotation C",
+        "chance": "100.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Ceres/Thon (Caches)",
+        "detail": "Ceres/Thon (Caches), Rotation C",
+        "chance": "100.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Jupiter/Adrastea (Caches)",
+        "detail": "Jupiter/Adrastea (Caches), Rotation C",
+        "chance": "100.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Jupiter/Carpo (Caches)",
+        "detail": "Jupiter/Carpo (Caches), Rotation C",
+        "chance": "100.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Saturn/Calypso (Caches)",
+        "detail": "Saturn/Calypso (Caches), Rotation C",
+        "chance": "100.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Saturn/Pallene (Caches)",
+        "detail": "Saturn/Pallene (Caches), Rotation C",
+        "chance": "100.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Lua/Plato (Caches)",
+        "detail": "Lua/Plato (Caches), Rotation C",
+        "chance": "1082.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Hallowed Flame Mission Caches",
+        "detail": "Hallowed Flame Mission Caches, Rotation B",
+        "chance": "1106.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Hallowed Flame Endurance Caches",
+        "detail": "Hallowed Flame Endurance Caches, Rotation B",
+        "chance": "1265.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Deimos/Formido (Caches)",
+        "detail": "Deimos/Formido (Caches), Rotation C",
+        "chance": "1936.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Kuva Fortress/Dakata (Caches)",
+        "detail": "Kuva Fortress/Dakata (Caches), Rotation C",
+        "chance": "367.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Neptune/Halimede (Caches)",
+        "detail": "Neptune/Halimede (Caches), Rotation C",
+        "chance": "367.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Neptune/Thalassa (Caches)",
+        "detail": "Neptune/Thalassa (Caches), Rotation C",
+        "chance": "367.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Pluto/Charon (Caches)",
+        "detail": "Pluto/Charon (Caches), Rotation C",
+        "chance": "367.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Pluto/Cypress (Caches)",
+        "detail": "Pluto/Cypress (Caches), Rotation C",
+        "chance": "367.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Sedna/Phithale (Caches)",
+        "detail": "Sedna/Phithale (Caches), Rotation C",
+        "chance": "367.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Sedna/Rusalka (Caches)",
+        "detail": "Sedna/Rusalka (Caches), Rotation C",
+        "chance": "367.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Uranus/Portia (Caches)",
+        "detail": "Uranus/Portia (Caches), Rotation C",
+        "chance": "367.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Void/Stribog (Caches)",
+        "detail": "Void/Stribog (Caches), Rotation C",
+        "chance": "367.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Void/Marduk (Caches)",
+        "detail": "Void/Marduk (Caches), Rotation C",
+        "chance": "442.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Corrupted Vor",
+        "detail": "Corrupted Vor",
+        "chance": "5000.00%"
+      },
+      {
         "type": "Bounty",
         "method": "Cephalon Simaris",
         "detail": "Cephalon Simaris, Complete Hidden Messages",
@@ -12714,7 +14677,7 @@
     "name": "Mirage Prime",
     "slug": "mirage-prime",
     "masteryReq": 0,
-    "description": "Dazzle the opposition with this golden master of illusion and mayhem. Featuring altered mod polarities allow for greater customization.",
+    "description": "Dazzle the opposition with this golden master of illusion and mayhem. Featuring altered mod polarities for greater customization.",
     "imageUrl": "https://cdn.warframestat.us/img/MiragePrime.png",
     "wikiUrl": "https://wiki.warframe.com/w/Mirage%2FPrime",
     "health": 200,
@@ -13105,6 +15068,113 @@
     "aura": "naramon"
   },
   {
+    "name": "Narin",
+    "slug": "narin",
+    "masteryReq": 0,
+    "description": "Narin descends in swirling eddies, her blade keen and deadly as an icy wind. She wields ice to defend as deftly as her swift rapier strikes.",
+    "imageUrl": "https://cdn.warframestat.us/img/Narin.png",
+    "wikiUrl": "https://wiki.warframe.com/w/Narin",
+    "health": 270,
+    "shield": 550,
+    "armor": 165,
+    "energy": 200,
+    "sprint": 1.1,
+    "abilities": [
+      {
+        "name": "Neote",
+        "description": "Lunge with Narin's ice rapier Neote, inflicting <DT_FREEZE_COLOR> Cold Damage and <DT_FREEZE_COLOR> Cold and <DT_PUNCTURE_COLOR> Puncture Status Effect on foes directly ahead of her.\n\nGain Ice for each enemy hit."
+      },
+      {
+        "name": "Naraemagi",
+        "description": "Recover Shields by absorbing <DT_FREEZE_COLOR> Cold Status Effect from nearby enemies. Gain <OVERGUARD_GAIN> Overguard if at full Shields.\n\nGain Ice for each enemy hit."
+      },
+      {
+        "name": "Hakchum",
+        "description": "Tap to leap into the air, tap again to land at target location. Applies <DT_FREEZE_COLOR> Cold Damage Vulnerability and Status Effect in a large radius upon landing.\n\nGain Ice for each enemy hit."
+      },
+      {
+        "name": "Nurinarim",
+        "description": "Requires full Ice to cast. An ancestral spirit descends upon Narin and she begins sword dancing for continuous nearby damage. Press Attack to launch shattering icy slashes that deplete Armor and Shields. Hitting Frozen enemies causes them to explode, dealing massive radial <DT_FREEZE_COLOR> Cold Damage. Attacks on Marked Targets cost no Ice and do more damage."
+      }
+    ],
+    "passiveDescription": "Each stack of <DT_FREEZE_COLOR>Cold Status Effect on enemies increase chance to spawn Sangodae pickup by |CHANCE|%, granting <DT_FREEZE_COLOR>Extra Cold Damage on Primary and Secondary weapons for |DURATION|s. Narin also gains Cold Damage for her abilities.",
+    "isPrime": false,
+    "variantType": null,
+    "variants": [],
+    "acquisition": [
+      {
+        "type": "Bounty",
+        "method": "Zariman/Halako Perimeter (Exterminate)",
+        "detail": "Zariman/Halako Perimeter (Exterminate)",
+        "chance": "889.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Zariman/The Greenway (Mobile Defense)",
+        "detail": "Zariman/The Greenway (Mobile Defense)",
+        "chance": "889.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Zariman/Everview Arc (Void Flood)",
+        "detail": "Zariman/Everview Arc (Void Flood), Rotation A",
+        "chance": "423.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Zariman/Tuvul Commons (Void Cascade)",
+        "detail": "Zariman/Tuvul Commons (Void Cascade), Rotation A",
+        "chance": "423.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Zariman/Oro Works (Void Armageddon)",
+        "detail": "Zariman/Oro Works (Void Armageddon), Rotation A",
+        "chance": "423.00%"
+      }
+    ],
+    "components": [
+      {
+        "name": "Blueprint",
+        "fullName": "Narin Blueprint",
+        "ducats": null,
+        "tradable": false,
+        "relics": []
+      },
+      {
+        "name": "Chassis",
+        "fullName": "Narin Chassis",
+        "ducats": null,
+        "tradable": false,
+        "relics": []
+      },
+      {
+        "name": "Neuroptics",
+        "fullName": "Narin Neuroptics",
+        "ducats": null,
+        "tradable": false,
+        "relics": []
+      },
+      {
+        "name": "Systems",
+        "fullName": "Narin Systems",
+        "ducats": null,
+        "tradable": false,
+        "relics": []
+      }
+    ],
+    "buildTime": 259200,
+    "buildPrice": 25000,
+    "vaulted": false,
+    "sex": "Female",
+    "introduced": "Update 44.0",
+    "polarities": [
+      "madurai",
+      "vazarin"
+    ],
+    "aura": "naramon"
+  },
+  {
     "name": "Nekros",
     "slug": "nekros",
     "masteryReq": 0,
@@ -13213,7 +15283,7 @@
     "name": "Nekros Prime",
     "slug": "nekros-prime",
     "masteryReq": 0,
-    "description": "Death's new master. Featuring altered mod polarities allow for greater customization.",
+    "description": "Death's new master. Featuring altered mod polarities for greater customization.",
     "imageUrl": "https://cdn.warframestat.us/img/NekrosPrime.png",
     "wikiUrl": "https://wiki.warframe.com/w/Nekros%2FPrime",
     "health": 270,
@@ -14178,9 +16248,153 @@
       },
       {
         "type": "Bounty",
-        "method": "Eris/Oestrus (Infested Salvage)",
-        "detail": "Eris/Oestrus (Infested Salvage), Rotation C",
+        "method": "Eris Mortem/Oestrus (Infested Salvage)",
+        "detail": "Eris Mortem/Oestrus (Infested Salvage), Rotation C",
         "chance": "1429.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "The Icebind: Crested Frozen Chests",
+        "detail": "The Icebind: Crested Frozen Chests, Rotation B",
+        "chance": "100.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Demolisher Bailiff",
+        "detail": "Demolisher Bailiff",
+        "chance": "10000.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Demolisher Heavy Gunner",
+        "detail": "Demolisher Heavy Gunner",
+        "chance": "10000.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Demolisher Kuva Guardian",
+        "detail": "Demolisher Kuva Guardian",
+        "chance": "10000.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Demolisher Nox",
+        "detail": "Demolisher Nox",
+        "chance": "10000.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Kuva Fortress/Tamu (Disruption)",
+        "detail": "Kuva Fortress/Tamu (Disruption), Rotation A",
+        "chance": "10000.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Steel Meridian",
+        "detail": "Steel Meridian, General",
+        "chance": "10000.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Sorties",
+        "detail": "Sorties",
+        "chance": "1200.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Earth/Cetus (Level 15 - 25 Plague Star)",
+        "detail": "Earth/Cetus (Level 15 - 25 Plague Star), Rotation A",
+        "chance": "1228.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Hallowed Flame Endurance Caches",
+        "detail": "Hallowed Flame Endurance Caches, Rotation B",
+        "chance": "1265.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Hallowed Flame Mission Caches",
+        "detail": "Hallowed Flame Mission Caches, Rotation B",
+        "chance": "1265.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Venus/Orb Vallis (Level 30 - 50 Orb Vallis Bounty)",
+        "detail": "Venus/Orb Vallis (Level 30 - 50 Orb Vallis Bounty), Rotation C",
+        "chance": "1667.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Earth/Cetus (Level 30 - 50 Cetus Bounty)",
+        "detail": "Earth/Cetus (Level 30 - 50 Cetus Bounty), Rotation C",
+        "chance": "1702.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Duviri/Endless: Repeated Rewards (Hard)",
+        "detail": "Duviri/Endless: Repeated Rewards (Hard)",
+        "chance": "1726.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Void Surplus",
+        "detail": "Void Surplus",
+        "chance": "200.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Elite Sanctuary Onslaught",
+        "detail": "Elite Sanctuary Onslaught, Rotation A",
+        "chance": "251.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "The Icebind: Frozen Chests",
+        "detail": "The Icebind: Frozen Chests, Rotation B",
+        "chance": "3000.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Duviri/Endless: Tier 1 (Hard)",
+        "detail": "Duviri/Endless: Tier 1 (Hard)",
+        "chance": "443.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Duviri/Endless: Tier 3 (Hard)",
+        "detail": "Duviri/Endless: Tier 3 (Hard)",
+        "chance": "443.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Duviri/Endless: Tier 4 (Hard)",
+        "detail": "Duviri/Endless: Tier 4 (Hard)",
+        "chance": "443.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Deimos/Cambion Drift (Level 100 - 100 Cambion Drift Bounty)",
+        "detail": "Deimos/Cambion Drift (Level 100 - 100 Cambion Drift Bounty), Rotation A",
+        "chance": "444.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Deimos/Cambion Drift (Level 40 - 60 Cambion Drift Bounty)",
+        "detail": "Deimos/Cambion Drift (Level 40 - 60 Cambion Drift Bounty), Rotation A",
+        "chance": "444.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Earth/Cetus (Level 100 - 100 Cetus Bounty)",
+        "detail": "Earth/Cetus (Level 100 - 100 Cetus Bounty), Rotation A",
+        "chance": "473.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Earth/Cetus (Level 40 - 60 Cetus Bounty)",
+        "detail": "Earth/Cetus (Level 40 - 60 Cetus Bounty), Rotation A",
+        "chance": "473.00%"
       }
     ],
     "components": [
@@ -14203,7 +16417,65 @@
         "fullName": "Nidus Kuva",
         "ducats": null,
         "tradable": false,
-        "relics": []
+        "relics": [
+          {
+            "relic": "Requiem I",
+            "era": "Requiem",
+            "code": "I",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
+            "relic": "Requiem II",
+            "era": "Requiem",
+            "code": "II",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
+            "relic": "Requiem III",
+            "era": "Requiem",
+            "code": "III",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
+            "relic": "Requiem IV",
+            "era": "Requiem",
+            "code": "IV",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
+            "relic": "Requiem undefined",
+            "era": "Requiem",
+            "code": "undefined",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 25.33
+            }
+          }
+        ]
       },
       {
         "name": "Neuroptics",
@@ -14908,6 +17180,18 @@
         "tradable": true,
         "relics": [
           {
+            "relic": "Axi S22",
+            "era": "Axi",
+            "code": "S22",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          },
+          {
             "relic": "Axi S4",
             "era": "Axi",
             "code": "S4",
@@ -14955,6 +17239,18 @@
             "relic": "Lith N1",
             "era": "Lith",
             "code": "N1",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 10,
+              "Intact": 2,
+              "Exceptional": 4,
+              "Flawless": 6
+            }
+          },
+          {
+            "relic": "Lith N27",
+            "era": "Lith",
+            "code": "N27",
             "rarity": "Uncommon",
             "chances": {
               "Radiant": 10,
@@ -15054,6 +17350,18 @@
               "Exceptional": 23.33,
               "Intact": 25.33
             }
+          },
+          {
+            "relic": "Neo D11",
+            "era": "Neo",
+            "code": "D11",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
           }
         ]
       },
@@ -15103,6 +17411,18 @@
             "relic": "Meso S1",
             "era": "Meso",
             "code": "S1",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
+            "relic": "Meso S23",
+            "era": "Meso",
+            "code": "S23",
             "rarity": "Uncommon",
             "chances": {
               "Radiant": 16.67,
@@ -15316,6 +17636,18 @@
             }
           },
           {
+            "relic": "Neo R7",
+            "era": "Neo",
+            "code": "R7",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
             "relic": "Neo V1",
             "era": "Neo",
             "code": "V1",
@@ -15372,6 +17704,18 @@
             }
           },
           {
+            "relic": "Lith M12",
+            "era": "Lith",
+            "code": "M12",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          },
+          {
             "relic": "Neo R1",
             "era": "Neo",
             "code": "R1",
@@ -15391,6 +17735,18 @@
         "ducats": 100,
         "tradable": true,
         "relics": [
+          {
+            "relic": "Axi N26",
+            "era": "Axi",
+            "code": "N26",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 10,
+              "Intact": 2,
+              "Exceptional": 4,
+              "Flawless": 6
+            }
+          },
           {
             "relic": "Meso N1",
             "era": "Meso",
@@ -15460,6 +17816,18 @@
             }
           },
           {
+            "relic": "Meso E9",
+            "era": "Meso",
+            "code": "E9",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          },
+          {
             "relic": "Neo S2",
             "era": "Neo",
             "code": "S2",
@@ -15509,7 +17877,7 @@
       },
       {
         "name": "Renewal",
-        "description": "Generates a protective aura that grants bonus Armor to Oberon and his allies and restores allies’ Health over time. Healing is doubled while within the radius of Hallowed Ground."
+        "description": "Generates a protective aura that grants bonus Armor to Oberon and his allies and restores allies' Health over time. Healing is doubled while within the radius of Hallowed Ground."
       },
       {
         "name": "Reckoning",
@@ -15662,7 +18030,7 @@
       },
       {
         "name": "Renewal",
-        "description": "Generates a protective aura that grants bonus Armor to Oberon and his allies and restores allies’ Health over time. Healing is doubled while within the radius of Hallowed Ground."
+        "description": "Generates a protective aura that grants bonus Armor to Oberon and his allies and restores allies' Health over time. Healing is doubled while within the radius of Hallowed Ground."
       },
       {
         "name": "Reckoning",
@@ -16560,7 +18928,7 @@
     "abilities": [
       {
         "name": "Mercy's Kiss",
-        "description": "Leap onto an enemy and pierce them with Oraxia’s spider legs, dealing <DT_POISON_COLOR>Toxin Damage. Enemies defeated by this attack have a chance to drop Health or Energy Orbs."
+        "description": "Leap onto an enemy and pierce them with Oraxia's spider legs, dealing <DT_POISON_COLOR>Toxin Damage. Enemies defeated by this attack have a chance to drop Health or Energy Orbs."
       },
       {
         "name": "Webbed Embrace",
@@ -16666,7 +19034,7 @@
       },
       {
         "name": "Celestial Clash",
-        "description": "Sirius & Orion take to the skies in a cosmic duel. Each attack consumes a Constellation Star to inflict colossal collateral <DT_EXPLOSION_COLOR>Blast damage. Match the star's color to the Warframes color to gain increased Critical Chance.\n\n|LEFT_ATTACK| Sirius attacks\n|RIGHT_ATTACK| Orion attacks\n\nGenerate Constellation Stars by using abilities. No more than two stars of the same color can be added in a row."
+        "description": "Sirius & Orion take to the skies in a cosmic duel. Each attack consumes a Constellation Star to inflict colossal collateral |DAMAGE_TYPE| damage. Match the star's color to the Warframes color to gain increased Critical Chance.\n\n|LEFT_ATTACK| Sirius attacks\n|RIGHT_ATTACK| Orion attacks\n\nGenerate Constellation Stars by using abilities. No more than two stars of the same color can be added in a row."
       }
     ],
     "passiveDescription": "Swapping between them grants |EFFICIENCY|% Ability Efficiency for the next |COUNT| casts.\n\nWhen below 50 energy, Sirius & Orion will steal energy from each other.",
@@ -16681,8 +19049,8 @@
     "sex": "Male",
     "introduced": "Update 43.0",
     "polarities": [
-      "vazarin",
       "madurai",
+      "naramon",
       "aura"
     ],
     "aura": "naramon"
@@ -16953,6 +19321,18 @@
               "Exceptional": 23.33,
               "Intact": 25.33
             }
+          },
+          {
+            "relic": "Neo O4",
+            "era": "Neo",
+            "code": "O4",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
           }
         ]
       },
@@ -16999,6 +19379,18 @@
             }
           },
           {
+            "relic": "Neo P11",
+            "era": "Neo",
+            "code": "P11",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 10,
+              "Intact": 2,
+              "Exceptional": 4,
+              "Flawless": 6
+            }
+          },
+          {
             "relic": "Neo P7",
             "era": "Neo",
             "code": "P7",
@@ -17018,6 +19410,18 @@
         "ducats": 45,
         "tradable": true,
         "relics": [
+          {
+            "relic": "Axi A23",
+            "era": "Axi",
+            "code": "A23",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          },
           {
             "relic": "Axi S16",
             "era": "Axi",
@@ -17169,6 +19573,18 @@
               "Exceptional": 4,
               "Flawless": 6
             }
+          },
+          {
+            "relic": "Meso I3",
+            "era": "Meso",
+            "code": "I3",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
           }
         ]
       }
@@ -17230,6 +19646,12 @@
         "method": "Deimos/Albrecht's Laboratories (Level  65 - 70 Entrati Lab Bounty)",
         "detail": "Deimos/Albrecht's Laboratories (Level  65 - 70 Entrati Lab Bounty), Rotation C",
         "chance": "1356.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Deimos/Albrecht's Laboratories (Level  115 - 120 Entrati Lab Bounty)",
+        "detail": "Deimos/Albrecht's Laboratories (Level  115 - 120 Entrati Lab Bounty), Rotation C",
+        "chance": "1471.00%"
       },
       {
         "type": "Bounty",
@@ -18028,6 +20450,18 @@
               "Exceptional": 4,
               "Flawless": 6
             }
+          },
+          {
+            "relic": "Neo R8",
+            "era": "Neo",
+            "code": "R8",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 10,
+              "Intact": 2,
+              "Exceptional": 4,
+              "Flawless": 6
+            }
           }
         ]
       },
@@ -18041,6 +20475,18 @@
             "relic": "Lith E1",
             "era": "Lith",
             "code": "E1",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          },
+          {
+            "relic": "Meso B14",
+            "era": "Meso",
+            "code": "B14",
             "rarity": "Uncommon",
             "chances": {
               "Intact": 11,
@@ -18116,6 +20562,18 @@
               "Flawless": 17,
               "Radiant": 20
             }
+          },
+          {
+            "relic": "Meso S24",
+            "era": "Meso",
+            "code": "S24",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
           }
         ]
       },
@@ -18129,6 +20587,18 @@
             "relic": "Axi S3",
             "era": "Axi",
             "code": "S3",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
+            "relic": "Lith G16",
+            "era": "Lith",
+            "code": "G16",
             "rarity": "Uncommon",
             "chances": {
               "Radiant": 16.67,
@@ -18743,7 +21213,7 @@
     "abilities": [
       {
         "name": "Reap",
-        "description": "Sevagoth's Shadow flies outward ravaging enemies in his path. Survivors are damaged by Death’s Harvest over time. The souls of the dead fill the Death Well."
+        "description": "Sevagoth's Shadow flies outward ravaging enemies in his path. Survivors are damaged by Death's Harvest over time. The souls of the dead fill the Death Well."
       },
       {
         "name": "Sow",
@@ -18788,15 +21258,15 @@
       },
       {
         "type": "Bounty",
-        "method": "Void Storm (Veil Proxima)",
-        "detail": "Void Storm (Veil Proxima)",
-        "chance": "1000.00%"
-      },
-      {
-        "type": "Bounty",
         "method": "Void Storm (Neptune)",
         "detail": "Void Storm (Neptune)",
         "chance": "952.00%"
+      },
+      {
+        "type": "Bounty",
+        "method": "Void Storm (Veil Proxima)",
+        "detail": "Void Storm (Veil Proxima)",
+        "chance": "976.00%"
       }
     ],
     "components": [
@@ -18855,7 +21325,7 @@
     "abilities": [
       {
         "name": "Reap",
-        "description": "Sevagoth's Shadow flies outward ravaging enemies in his path. Survivors are damaged by Death’s Harvest over time. The souls of the dead fill the Death Well."
+        "description": "Sevagoth's Shadow flies outward ravaging enemies in his path. Survivors are damaged by Death's Harvest over time. The souls of the dead fill the Death Well."
       },
       {
         "name": "Sow",
@@ -18922,6 +21392,18 @@
             "relic": "Lith L7",
             "era": "Lith",
             "code": "L7",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          },
+          {
+            "relic": "Lith S20",
+            "era": "Lith",
+            "code": "S20",
             "rarity": "Uncommon",
             "chances": {
               "Intact": 11,
@@ -19011,6 +21493,18 @@
             }
           },
           {
+            "relic": "Lith S20",
+            "era": "Lith",
+            "code": "S20",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 10,
+              "Intact": 2,
+              "Exceptional": 4,
+              "Flawless": 6
+            }
+          },
+          {
             "relic": "Neo S20",
             "era": "Neo",
             "code": "S20",
@@ -19070,6 +21564,18 @@
             "relic": "Meso A9",
             "era": "Meso",
             "code": "A9",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
+            "relic": "Meso E8",
+            "era": "Meso",
+            "code": "E8",
             "rarity": "Uncommon",
             "chances": {
               "Radiant": 16.67,
@@ -19217,6 +21723,18 @@
               "Exceptional": 23.33,
               "Intact": 25.33
             }
+          },
+          {
+            "relic": "Neo N25",
+            "era": "Neo",
+            "code": "N25",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
           }
         ]
       }
@@ -19260,7 +21778,7 @@
       },
       {
         "name": "Celestial Clash",
-        "description": "Sirius & Orion take to the skies in a cosmic duel. Each attack consumes a Constellation Star to inflict colossal collateral <DT_EXPLOSION_COLOR>Blast damage. Match the star's color to the Warframes color to gain increased Critical Chance.\n\n|LEFT_ATTACK| Sirius attacks\n|RIGHT_ATTACK| Orion attacks\n\nGenerate Constellation Stars by using abilities. No more than two stars of the same color can be added in a row."
+        "description": "Sirius & Orion take to the skies in a cosmic duel. Each attack consumes a Constellation Star to inflict colossal collateral |DAMAGE_TYPE| damage. Match the star's color to the Warframes color to gain increased Critical Chance.\n\n|LEFT_ATTACK| Sirius attacks\n|RIGHT_ATTACK| Orion attacks\n\nGenerate Constellation Stars by using abilities. No more than two stars of the same color can be added in a row."
       }
     ],
     "passiveDescription": "Swapping between them grants |EFFICIENCY|% Ability Efficiency for the next |COUNT| casts.\n\nWhen below 50 energy, Sirius & Orion will steal energy from each other.",
@@ -19318,7 +21836,7 @@
     "introduced": "Update 43.0",
     "polarities": [
       "vazarin",
-      "madurai",
+      "naramon",
       "aura"
     ],
     "aura": "vazarin"
@@ -19482,6 +22000,42 @@
               "Exceptional": 23.33,
               "Intact": 25.33
             }
+          },
+          {
+            "relic": "Axi K13",
+            "era": "Axi",
+            "code": "K13",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
+            "relic": "Lith R6",
+            "era": "Lith",
+            "code": "R6",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
+            "relic": "Neo V13",
+            "era": "Neo",
+            "code": "V13",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
           }
         ]
       },
@@ -19532,6 +22086,30 @@
         "tradable": true,
         "relics": [
           {
+            "relic": "Axi A25",
+            "era": "Axi",
+            "code": "A25",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          },
+          {
+            "relic": "Neo C10",
+            "era": "Neo",
+            "code": "C10",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          },
+          {
             "relic": "Neo Y1",
             "era": "Neo",
             "code": "Y1",
@@ -19577,7 +22155,7 @@
       },
       {
         "name": "Overdrive",
-        "description": "Drive loudspeakers into epic distortion to create a damaging wave of <DT_FIRE_COLOR>Heat Damage while also increasing vulnerability to Critical Chance. \n\nBackbeat Timing: Doubles Critical Chance. Increases the Duration and <DT_FIRE_COLOR>Heat Damage of Ripper’s Wail when it deals damage."
+        "description": "Drive loudspeakers into epic distortion to create a damaging wave of <DT_FIRE_COLOR>Heat Damage while also increasing vulnerability to Critical Chance. \n\nBackbeat Timing: Doubles Critical Chance. Increases the Duration and <DT_FIRE_COLOR>Heat Damage of Ripper's Wail when it deals damage."
       },
       {
         "name": "Ripper's Wail",
@@ -20729,8 +23307,8 @@
       },
       {
         "type": "Bounty",
-        "method": "Roathe",
-        "detail": "Roathe",
+        "method": "The Descendia: Roathe",
+        "detail": "The Descendia: Roathe",
         "chance": "1250.00%"
       }
     ],
@@ -20878,7 +23456,7 @@
     "name": "Valkyr Prime",
     "slug": "valkyr-prime",
     "masteryReq": 0,
-    "description": "A proud fighter emerges unscarred by time or malice. Featuring altered mod polarities allow for greater customization.",
+    "description": "A proud fighter emerges unscarred by time or malice. Featuring altered mod polarities for greater customization.",
     "imageUrl": "https://cdn.warframestat.us/img/ValkyrPrime.png",
     "wikiUrl": "https://wiki.warframe.com/w/Valkyr%2FPrime",
     "health": 650,
@@ -21920,6 +24498,18 @@
             }
           },
           {
+            "relic": "Lith V20",
+            "era": "Lith",
+            "code": "V20",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
             "relic": "Neo O1",
             "era": "Neo",
             "code": "O1",
@@ -21939,6 +24529,18 @@
         "ducats": 45,
         "tradable": true,
         "relics": [
+          {
+            "relic": "Axi N26",
+            "era": "Axi",
+            "code": "N26",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          },
           {
             "relic": "Axi V8",
             "era": "Axi",
@@ -22008,6 +24610,18 @@
             }
           },
           {
+            "relic": "Meso V19",
+            "era": "Meso",
+            "code": "V19",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 10,
+              "Intact": 2,
+              "Exceptional": 4,
+              "Flawless": 6
+            }
+          },
+          {
             "relic": "Neo V8",
             "era": "Neo",
             "code": "V8",
@@ -22043,6 +24657,18 @@
             "relic": "Axi L4",
             "era": "Axi",
             "code": "L4",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          },
+          {
+            "relic": "Lith M11",
+            "era": "Lith",
+            "code": "M11",
             "rarity": "Uncommon",
             "chances": {
               "Intact": 11,
@@ -22113,14 +24739,14 @@
       },
       {
         "name": "Lycath's Hunt",
-        "description": "(TAP) Lycath hunts to sustain the pack. Enemies killed by melee attacks drop health orbs and enemies killed by headshots drop energy orbs. Increase the duration of Lycath’s hunt by killing enemies affected by 5 or more Status Effects.\n\n(HOLD) Lycath guards Voruna with increased Heavy Attack efficiency."
+        "description": "(TAP) Lycath hunts to sustain the pack. Enemies killed by melee attacks drop health orbs and enemies killed by headshots drop energy orbs. Increase the duration of Lycath's hunt by killing enemies affected by 5 or more Status Effects.\n\n(HOLD) Lycath guards Voruna with increased Heavy Attack efficiency."
       },
       {
         "name": "Ulfrun's Descent",
         "description": "(TAP) Voruna drops to all fours and prepares 5 brutal charges that lock onto enemies. Ulfrun, the most powerful wolf, leads the attack as Voruna dashes toward her target. The pack deals increased damage to targets and nearby enemies that are inflicted by Status Effects. Lethal attacks double the damage of Voruna's remaining charges.\n\n(HOLD) Ulfrun guards Voruna. If Voruna falls during this time, Ulfrun dies in her place."
       }
     ],
-    "passiveDescription": "Voruna never fights alone. In mission, hold Abilities to call upon each wolf’s unique Passive power.",
+    "passiveDescription": "Voruna never fights alone. In mission, hold Abilities to call upon each wolf's unique Passive power.",
     "isPrime": false,
     "variantType": null,
     "variants": [
@@ -22140,13 +24766,13 @@
         "type": "Bounty",
         "method": "Lua/Circulus (Survival)",
         "detail": "Lua/Circulus (Survival), Rotation C",
-        "chance": "1224.00%"
+        "chance": "1154.00%"
       },
       {
         "type": "Bounty",
         "method": "Lua/Yuvarium (Survival)",
         "detail": "Lua/Yuvarium (Survival), Rotation C",
-        "chance": "682.00%"
+        "chance": "612.00%"
       }
     ],
     "components": [
@@ -22220,14 +24846,14 @@
       },
       {
         "name": "Lycath's Hunt",
-        "description": "(TAP) Lycath hunts to sustain the pack. Enemies killed by melee attacks drop health orbs and enemies killed by headshots drop energy orbs. Increase the duration of Lycath’s hunt by killing enemies affected by 5 or more Status Effects.\n\n(HOLD) Lycath guards Voruna with increased Heavy Attack efficiency."
+        "description": "(TAP) Lycath hunts to sustain the pack. Enemies killed by melee attacks drop health orbs and enemies killed by headshots drop energy orbs. Increase the duration of Lycath's hunt by killing enemies affected by 5 or more Status Effects.\n\n(HOLD) Lycath guards Voruna with increased Heavy Attack efficiency."
       },
       {
         "name": "Ulfrun's Descent",
         "description": "(TAP) Voruna drops to all fours and prepares 5 brutal charges that lock onto enemies. Ulfrun, the most powerful wolf, leads the attack as Voruna dashes toward her target. The pack deals increased damage to targets and nearby enemies that are inflicted by Status Effects. Lethal attacks double the damage of Voruna's remaining charges.\n\n(HOLD) Ulfrun guards Voruna. If Voruna falls during this time, Ulfrun dies in her place."
       }
     ],
-    "passiveDescription": "Voruna never fights alone. In mission, hold Abilities to call upon each wolf’s unique Passive power.",
+    "passiveDescription": "Voruna never fights alone. In mission, hold Abilities to call upon each wolf's unique Passive power.",
     "isPrime": true,
     "variantType": "Prime",
     "variants": [
@@ -22284,9 +24910,33 @@
             }
           },
           {
+            "relic": "Axi C13",
+            "era": "Axi",
+            "code": "C13",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          },
+          {
             "relic": "Lith N19",
             "era": "Lith",
             "code": "N19",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          },
+          {
+            "relic": "Meso D10",
+            "era": "Meso",
+            "code": "D10",
             "rarity": "Uncommon",
             "chances": {
               "Intact": 11,
@@ -22326,6 +24976,18 @@
               "Flawless": 17,
               "Radiant": 20
             }
+          },
+          {
+            "relic": "Neo R6",
+            "era": "Neo",
+            "code": "R6",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
           }
         ]
       },
@@ -22348,9 +25010,45 @@
             }
           },
           {
+            "relic": "Lith V12",
+            "era": "Lith",
+            "code": "V12",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 10,
+              "Intact": 2,
+              "Exceptional": 4,
+              "Flawless": 6
+            }
+          },
+          {
+            "relic": "Meso V17",
+            "era": "Meso",
+            "code": "V17",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 10,
+              "Intact": 2,
+              "Exceptional": 4,
+              "Flawless": 6
+            }
+          },
+          {
             "relic": "Neo V11",
             "era": "Neo",
             "code": "V11",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 10,
+              "Intact": 2,
+              "Exceptional": 4,
+              "Flawless": 6
+            }
+          },
+          {
+            "relic": "Neo V12",
+            "era": "Neo",
+            "code": "V12",
             "rarity": "Uncommon",
             "chances": {
               "Radiant": 10,
@@ -23682,6 +26380,18 @@
               "Flawless": 17,
               "Radiant": 20
             }
+          },
+          {
+            "relic": "Neo V12",
+            "era": "Neo",
+            "code": "V12",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
           }
         ]
       },
@@ -23872,7 +26582,7 @@
     ],
     "buildTime": 259200,
     "buildPrice": 25000,
-    "vaulted": false,
+    "vaulted": true,
     "sex": "Non-binary",
     "introduced": "Hotfix 37.0.9",
     "polarities": [
@@ -24031,6 +26741,30 @@
         "tradable": true,
         "relics": [
           {
+            "relic": "Lith C15",
+            "era": "Lith",
+            "code": "C15",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          },
+          {
+            "relic": "Lith P10",
+            "era": "Lith",
+            "code": "P10",
+            "rarity": "Uncommon",
+            "chances": {
+              "Intact": 11,
+              "Exceptional": 13,
+              "Flawless": 17,
+              "Radiant": 20
+            }
+          },
+          {
             "relic": "Meso D8",
             "era": "Meso",
             "code": "D8",
@@ -24087,6 +26821,18 @@
         "tradable": true,
         "relics": [
           {
+            "relic": "Axi A24",
+            "era": "Axi",
+            "code": "A24",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
             "relic": "Lith A10",
             "era": "Lith",
             "code": "A10",
@@ -24102,6 +26848,18 @@
             "relic": "Lith Z4",
             "era": "Lith",
             "code": "Z4",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
+            "relic": "Meso K9",
+            "era": "Meso",
+            "code": "K9",
             "rarity": "Uncommon",
             "chances": {
               "Radiant": 16.67,
@@ -24138,6 +26896,18 @@
             "relic": "Neo V11",
             "era": "Neo",
             "code": "V11",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 16.67,
+              "Flawless": 20,
+              "Exceptional": 23.33,
+              "Intact": 25.33
+            }
+          },
+          {
+            "relic": "Neo V12",
+            "era": "Neo",
+            "code": "V12",
             "rarity": "Uncommon",
             "chances": {
               "Radiant": 16.67,
@@ -24238,6 +27008,18 @@
             "relic": "Neo Y1",
             "era": "Neo",
             "code": "Y1",
+            "rarity": "Uncommon",
+            "chances": {
+              "Radiant": 10,
+              "Intact": 2,
+              "Exceptional": 4,
+              "Flawless": 6
+            }
+          },
+          {
+            "relic": "Neo Y2",
+            "era": "Neo",
+            "code": "Y2",
             "rarity": "Uncommon",
             "chances": {
               "Radiant": 10,

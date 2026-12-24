@@ -9,7 +9,7 @@ export default function Home() {
         role="status"
         aria-label="Latest Warframe update"
       >
-        Update 42: The Shadowgrapher
+        Update 45: Tau
       </aside>
       <div className="home-hero">
         <h1 className="home-hero__title">Warframe Arsenal</h1>

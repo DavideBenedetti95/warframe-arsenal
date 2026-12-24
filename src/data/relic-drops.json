@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-06-28T21:15:41.774Z",
+  "lastUpdated": "2026-12-24T23:10:49.248Z",
   "sourceUrl": "https://warframe-web-assets.nyc3.cdn.digitaloceanspaces.com/uploads/cms/hnfvc0o3jnfvc873njb03enrf56.html",
   "activeRelics": {
-    "Lith Q3": [
+    "Lith P10": [
       {
         "mission": "Final Stage",
         "rotation": null,
@@ -64,7 +64,7 @@
         "chance": 14.29
       }
     ],
-    "Lith A12": [
+    "Lith V12": [
       {
         "mission": "Mercury/Suisei (Spy)",
         "rotation": "Rotation B",
@@ -126,7 +126,7 @@
         "chance": 14.29
       }
     ],
-    "Lith K12": [
+    "Lith G15": [
       {
         "mission": "Mercury/Suisei (Spy)",
         "rotation": "Rotation B",
@@ -188,7 +188,7 @@
         "chance": 14.29
       }
     ],
-    "Lith T14": [
+    "Lith S19": [
       {
         "mission": "Mercury/Suisei (Spy)",
         "rotation": "Rotation B",
@@ -250,7 +250,7 @@
         "chance": 14.29
       }
     ],
-    "Lith G14": [
+    "Lith A14": [
       {
         "mission": "Mercury/Suisei (Spy)",
         "rotation": "Rotation B",
@@ -374,7 +374,7 @@
         "chance": 14.29
       }
     ],
-    "Lith V11": [
+    "Lith R6": [
       {
         "mission": "Mercury/Suisei (Spy)",
         "rotation": "Rotation B",
@@ -436,7 +436,7 @@
         "chance": 14.29
       }
     ],
-    "Meso D8": [
+    "Meso V18": [
       {
         "mission": "Mars/Olympus (Disruption)",
         "rotation": "Rotation C",
@@ -498,7 +498,7 @@
         "chance": 12.18
       }
     ],
-    "Meso X1": [
+    "Meso S16": [
       {
         "mission": "Mars/Olympus (Disruption)",
         "rotation": "Rotation C",
@@ -746,7 +746,7 @@
         "chance": 12.18
       }
     ],
-    "Meso V15": [
+    "Meso K9": [
       {
         "mission": "Jupiter/Io (Defense)",
         "rotation": "Rotation A",
@@ -808,7 +808,7 @@
         "chance": 10.17
       }
     ],
-    "Meso K8": [
+    "Meso V21": [
       {
         "mission": "Höllvania/Legacyte Harvest (Legacyte Harvest)",
         "rotation": "Rotation C",
@@ -870,7 +870,7 @@
         "chance": 12.18
       }
     ],
-    "Meso L5": [
+    "Meso D10": [
       {
         "mission": "Mars/Olympus (Disruption)",
         "rotation": "Rotation C",
@@ -1094,7 +1094,7 @@
         "chance": 14.29
       },
       {
-        "mission": "Eris/Zabala (Survival)",
+        "mission": "Eris Mortem/Zabala (Survival)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
         "chance": 14.29
@@ -1118,7 +1118,7 @@
         "chance": 14.29
       }
     ],
-    "Neo A16": [
+    "Neo C12": [
       {
         "mission": "Stage 2, Stage 3 of 4, and Stage 3 of 5",
         "rotation": null,
@@ -1156,7 +1156,7 @@
         "chance": 14.29
       },
       {
-        "mission": "Eris/Zabala (Survival)",
+        "mission": "Eris Mortem/Zabala (Survival)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
         "chance": 14.29
@@ -1180,7 +1180,7 @@
         "chance": 14.29
       }
     ],
-    "Neo T11": [
+    "Neo A17": [
       {
         "mission": "Jupiter/Callisto (Interception)",
         "rotation": "Rotation C",
@@ -1206,7 +1206,7 @@
         "chance": 14.29
       },
       {
-        "mission": "Eris/Zabala (Survival)",
+        "mission": "Eris Mortem/Zabala (Survival)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
         "chance": 14.29
@@ -1242,7 +1242,7 @@
         "chance": 12.5
       }
     ],
-    "Neo V12": [
+    "Neo K10": [
       {
         "mission": "Höllvania/Legacyte Harvest (Legacyte Harvest)",
         "rotation": "Rotation C",
@@ -1274,7 +1274,7 @@
         "chance": 14.29
       },
       {
-        "mission": "Eris/Zabala (Survival)",
+        "mission": "Eris Mortem/Zabala (Survival)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
         "chance": 14.29
@@ -1304,7 +1304,7 @@
         "chance": 13.56
       }
     ],
-    "Neo C8": [
+    "Neo R6": [
       {
         "mission": "Jupiter/Callisto (Interception)",
         "rotation": "Rotation C",
@@ -1330,7 +1330,7 @@
         "chance": 14.29
       },
       {
-        "mission": "Eris/Zabala (Survival)",
+        "mission": "Eris Mortem/Zabala (Survival)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
         "chance": 14.29
@@ -1366,7 +1366,7 @@
         "chance": 12.5
       }
     ],
-    "Neo Y1": [
+    "Neo Y2": [
       {
         "mission": "Jupiter/Callisto (Interception)",
         "rotation": "Rotation C",
@@ -1392,7 +1392,7 @@
         "chance": 14.29
       },
       {
-        "mission": "Eris/Zabala (Survival)",
+        "mission": "Eris Mortem/Zabala (Survival)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
         "chance": 14.29
@@ -1428,7 +1428,7 @@
         "chance": 12.5
       }
     ],
-    "Neo C9": [
+    "Neo C10": [
       {
         "mission": "Jupiter/Callisto (Interception)",
         "rotation": "Rotation C",
@@ -1454,7 +1454,7 @@
         "chance": 14.29
       },
       {
-        "mission": "Eris/Zabala (Survival)",
+        "mission": "Eris Mortem/Zabala (Survival)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
         "chance": 14.29
@@ -1490,128 +1490,128 @@
         "chance": 12.5
       }
     ],
-    "Axi S20": [
+    "Axi A25": [
       {
         "mission": "Pluto/Cerberus (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
         "mission": "Pluto/Cerberus (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Event: Eris/Sporid (Interception)",
+        "mission": "Event: Eris Mortem/Sporid (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Event: Eris/Sporid (Interception)",
+        "mission": "Event: Eris Mortem/Sporid (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Event: Eris/Phalan (Interception)",
+        "mission": "Event: Eris Mortem/Phalan (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Event: Eris/Phalan (Interception)",
+        "mission": "Event: Eris Mortem/Phalan (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Eris/Xini (Interception)",
+        "mission": "Eris Mortem/Xini (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Eris/Xini (Interception)",
+        "mission": "Eris Mortem/Xini (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
         "mission": "Sedna/Berehynia (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
         "mission": "Sedna/Berehynia (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       }
     ],
-    "Axi D6": [
+    "Axi K13": [
       {
         "mission": "Pluto/Cerberus (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
         "mission": "Pluto/Cerberus (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Event: Eris/Sporid (Interception)",
+        "mission": "Event: Eris Mortem/Sporid (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Event: Eris/Sporid (Interception)",
+        "mission": "Event: Eris Mortem/Sporid (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Event: Eris/Phalan (Interception)",
+        "mission": "Event: Eris Mortem/Phalan (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Event: Eris/Phalan (Interception)",
+        "mission": "Event: Eris Mortem/Phalan (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Eris/Xini (Interception)",
+        "mission": "Eris Mortem/Xini (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Eris/Xini (Interception)",
+        "mission": "Eris Mortem/Xini (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
         "mission": "Sedna/Berehynia (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
         "mission": "Sedna/Berehynia (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       }
     ],
     "Axi V14": [
@@ -1619,309 +1619,371 @@
         "mission": "Pluto/Cerberus (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
         "mission": "Pluto/Cerberus (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Event: Eris/Sporid (Interception)",
+        "mission": "Event: Eris Mortem/Sporid (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Event: Eris/Sporid (Interception)",
+        "mission": "Event: Eris Mortem/Sporid (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Event: Eris/Phalan (Interception)",
+        "mission": "Event: Eris Mortem/Phalan (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Event: Eris/Phalan (Interception)",
+        "mission": "Event: Eris Mortem/Phalan (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Eris/Xini (Interception)",
+        "mission": "Eris Mortem/Xini (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Eris/Xini (Interception)",
+        "mission": "Eris Mortem/Xini (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
         "mission": "Sedna/Berehynia (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
         "mission": "Sedna/Berehynia (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       }
     ],
-    "Axi T13": [
+    "Axi C12": [
       {
         "mission": "Pluto/Cerberus (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
         "mission": "Pluto/Cerberus (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Event: Eris/Sporid (Interception)",
+        "mission": "Event: Eris Mortem/Sporid (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Event: Eris/Sporid (Interception)",
+        "mission": "Event: Eris Mortem/Sporid (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Event: Eris/Phalan (Interception)",
+        "mission": "Event: Eris Mortem/Phalan (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Event: Eris/Phalan (Interception)",
+        "mission": "Event: Eris Mortem/Phalan (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Eris/Xini (Interception)",
+        "mission": "Eris Mortem/Xini (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Eris/Xini (Interception)",
+        "mission": "Eris Mortem/Xini (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
         "mission": "Sedna/Berehynia (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
         "mission": "Sedna/Berehynia (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       }
     ],
-    "Axi A21": [
+    "Axi A24": [
       {
         "mission": "Pluto/Cerberus (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
         "mission": "Pluto/Cerberus (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Event: Eris/Sporid (Interception)",
+        "mission": "Event: Eris Mortem/Sporid (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Event: Eris/Sporid (Interception)",
+        "mission": "Event: Eris Mortem/Sporid (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Event: Eris/Phalan (Interception)",
+        "mission": "Event: Eris Mortem/Phalan (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Event: Eris/Phalan (Interception)",
+        "mission": "Event: Eris Mortem/Phalan (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Eris/Xini (Interception)",
+        "mission": "Eris Mortem/Xini (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Eris/Xini (Interception)",
+        "mission": "Eris Mortem/Xini (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
         "mission": "Sedna/Berehynia (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
         "mission": "Sedna/Berehynia (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       }
     ],
-    "Axi A22": [
+    "Axi C13": [
       {
         "mission": "Pluto/Cerberus (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
         "mission": "Pluto/Cerberus (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Event: Eris/Sporid (Interception)",
+        "mission": "Event: Eris Mortem/Sporid (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Event: Eris/Sporid (Interception)",
+        "mission": "Event: Eris Mortem/Sporid (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Event: Eris/Phalan (Interception)",
+        "mission": "Event: Eris Mortem/Phalan (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Event: Eris/Phalan (Interception)",
+        "mission": "Event: Eris Mortem/Phalan (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Eris/Xini (Interception)",
+        "mission": "Eris Mortem/Xini (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Eris/Xini (Interception)",
+        "mission": "Eris Mortem/Xini (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
         "mission": "Sedna/Berehynia (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
         "mission": "Sedna/Berehynia (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       }
     ],
-    "Axi P10": [
+    "Axi K14": [
       {
         "mission": "Pluto/Cerberus (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
         "mission": "Pluto/Cerberus (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Event: Eris/Sporid (Interception)",
+        "mission": "Event: Eris Mortem/Sporid (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Event: Eris/Sporid (Interception)",
+        "mission": "Event: Eris Mortem/Sporid (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Event: Eris/Phalan (Interception)",
+        "mission": "Event: Eris Mortem/Phalan (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Event: Eris/Phalan (Interception)",
+        "mission": "Event: Eris Mortem/Phalan (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Eris/Xini (Interception)",
+        "mission": "Eris Mortem/Xini (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
-        "mission": "Eris/Xini (Interception)",
+        "mission": "Eris Mortem/Xini (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
         "mission": "Sedna/Berehynia (Interception)",
         "rotation": "Rotation B",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
       },
       {
         "mission": "Sedna/Berehynia (Interception)",
         "rotation": "Rotation C",
         "rarity": "Uncommon",
-        "chance": 14.29
+        "chance": 12.5
+      }
+    ],
+    "Axi C14": [
+      {
+        "mission": "Pluto/Cerberus (Interception)",
+        "rotation": "Rotation B",
+        "rarity": "Uncommon",
+        "chance": 12.5
+      },
+      {
+        "mission": "Pluto/Cerberus (Interception)",
+        "rotation": "Rotation C",
+        "rarity": "Uncommon",
+        "chance": 12.5
+      },
+      {
+        "mission": "Event: Eris Mortem/Sporid (Interception)",
+        "rotation": "Rotation B",
+        "rarity": "Uncommon",
+        "chance": 12.5
+      },
+      {
+        "mission": "Event: Eris Mortem/Sporid (Interception)",
+        "rotation": "Rotation C",
+        "rarity": "Uncommon",
+        "chance": 12.5
+      },
+      {
+        "mission": "Event: Eris Mortem/Phalan (Interception)",
+        "rotation": "Rotation B",
+        "rarity": "Uncommon",
+        "chance": 12.5
+      },
+      {
+        "mission": "Event: Eris Mortem/Phalan (Interception)",
+        "rotation": "Rotation C",
+        "rarity": "Uncommon",
+        "chance": 12.5
+      },
+      {
+        "mission": "Eris Mortem/Xini (Interception)",
+        "rotation": "Rotation B",
+        "rarity": "Uncommon",
+        "chance": 12.5
+      },
+      {
+        "mission": "Eris Mortem/Xini (Interception)",
+        "rotation": "Rotation C",
+        "rarity": "Uncommon",
+        "chance": 12.5
+      },
+      {
+        "mission": "Sedna/Berehynia (Interception)",
+        "rotation": "Rotation B",
+        "rarity": "Uncommon",
+        "chance": 12.5
+      },
+      {
+        "mission": "Sedna/Berehynia (Interception)",
+        "rotation": "Rotation C",
+        "rarity": "Uncommon",
+        "chance": 12.5
       }
     ],
     "Axi V10": [
@@ -2097,6 +2159,326 @@
         "rarity": "Rare",
         "chance": 4.8
       }
+    ],
+    "Meso C16": [
+      {
+        "mission": "Perita/Olivine (Exterminate)",
+        "rotation": null,
+        "rarity": "Rare",
+        "chance": 9.01
+      }
+    ],
+    "Neo L9": [
+      {
+        "mission": "Perita/Olivine (Exterminate)",
+        "rotation": null,
+        "rarity": "Rare",
+        "chance": 9.01
+      }
+    ],
+    "Neo R8": [
+      {
+        "mission": "Perita/Olivine (Exterminate)",
+        "rotation": null,
+        "rarity": "Rare",
+        "chance": 9.01
+      }
+    ],
+    "Neo A26": [
+      {
+        "mission": "Perita/Olivine (Exterminate)",
+        "rotation": null,
+        "rarity": "Rare",
+        "chance": 9.01
+      }
+    ],
+    "Lith G16": [
+      {
+        "mission": "Perita/Olivine (Exterminate)",
+        "rotation": null,
+        "rarity": "Rare",
+        "chance": 9.01
+      }
+    ],
+    "Meso E9": [
+      {
+        "mission": "Perita/Ooid (Survival)",
+        "rotation": "Rotation A",
+        "rarity": "Uncommon",
+        "chance": 10
+      },
+      {
+        "mission": "Perita/Ooid (Survival)",
+        "rotation": "Rotation C",
+        "rarity": "Rare",
+        "chance": 6.67
+      },
+      {
+        "mission": "Perita/Ooid (Survival)",
+        "rotation": "Rotation B",
+        "rarity": "Rare",
+        "chance": 5.66
+      }
+    ],
+    "Neo R7": [
+      {
+        "mission": "Perita/Ooid (Survival)",
+        "rotation": "Rotation A",
+        "rarity": "Uncommon",
+        "chance": 10
+      },
+      {
+        "mission": "Perita/Ooid (Survival)",
+        "rotation": "Rotation C",
+        "rarity": "Rare",
+        "chance": 6.67
+      },
+      {
+        "mission": "Perita/Ooid (Survival)",
+        "rotation": "Rotation B",
+        "rarity": "Rare",
+        "chance": 5.66
+      }
+    ],
+    "Lith M12": [
+      {
+        "mission": "Perita/Ooid (Survival)",
+        "rotation": "Rotation A",
+        "rarity": "Uncommon",
+        "chance": 10
+      },
+      {
+        "mission": "Perita/Ooid (Survival)",
+        "rotation": "Rotation C",
+        "rarity": "Rare",
+        "chance": 6.67
+      },
+      {
+        "mission": "Perita/Ooid (Survival)",
+        "rotation": "Rotation B",
+        "rarity": "Rare",
+        "chance": 5.66
+      }
+    ],
+    "Axi A27": [
+      {
+        "mission": "Perita/Ooid (Survival)",
+        "rotation": "Rotation A",
+        "rarity": "Uncommon",
+        "chance": 10
+      },
+      {
+        "mission": "Perita/Ooid (Survival)",
+        "rotation": "Rotation C",
+        "rarity": "Rare",
+        "chance": 6.67
+      },
+      {
+        "mission": "Perita/Ooid (Survival)",
+        "rotation": "Rotation B",
+        "rarity": "Rare",
+        "chance": 5.66
+      }
+    ],
+    "Lith N27": [
+      {
+        "mission": "Perita/Silica (Mobile Defense)",
+        "rotation": null,
+        "rarity": "Rare",
+        "chance": 9.01
+      }
+    ],
+    "Meso S23": [
+      {
+        "mission": "Perita/Silica (Mobile Defense)",
+        "rotation": null,
+        "rarity": "Rare",
+        "chance": 9.01
+      }
+    ],
+    "Meso S24": [
+      {
+        "mission": "Perita/Silica (Mobile Defense)",
+        "rotation": null,
+        "rarity": "Rare",
+        "chance": 9.01
+      }
+    ],
+    "Meso B14": [
+      {
+        "mission": "Perita/Silica (Mobile Defense)",
+        "rotation": null,
+        "rarity": "Rare",
+        "chance": 9.01
+      }
+    ],
+    "Lith V20": [
+      {
+        "mission": "Perita/Silica (Mobile Defense)",
+        "rotation": null,
+        "rarity": "Rare",
+        "chance": 9.01
+      }
+    ],
+    "Lith M11": [
+      {
+        "mission": "Perita/Coral  (Defense)",
+        "rotation": "Rotation A",
+        "rarity": "Uncommon",
+        "chance": 10
+      },
+      {
+        "mission": "Perita/Coral  (Defense)",
+        "rotation": "Rotation C",
+        "rarity": "Rare",
+        "chance": 6.67
+      },
+      {
+        "mission": "Perita/Coral  (Defense)",
+        "rotation": "Rotation B",
+        "rarity": "Rare",
+        "chance": 5.66
+      }
+    ],
+    "Axi N26": [
+      {
+        "mission": "Perita/Coral  (Defense)",
+        "rotation": "Rotation A",
+        "rarity": "Uncommon",
+        "chance": 10
+      },
+      {
+        "mission": "Perita/Coral  (Defense)",
+        "rotation": "Rotation C",
+        "rarity": "Rare",
+        "chance": 6.67
+      },
+      {
+        "mission": "Perita/Coral  (Defense)",
+        "rotation": "Rotation B",
+        "rarity": "Rare",
+        "chance": 5.66
+      }
+    ],
+    "Neo D11": [
+      {
+        "mission": "Perita/Coral  (Defense)",
+        "rotation": "Rotation A",
+        "rarity": "Uncommon",
+        "chance": 10
+      },
+      {
+        "mission": "Perita/Coral  (Defense)",
+        "rotation": "Rotation C",
+        "rarity": "Rare",
+        "chance": 6.67
+      },
+      {
+        "mission": "Perita/Coral  (Defense)",
+        "rotation": "Rotation B",
+        "rarity": "Rare",
+        "chance": 5.66
+      }
+    ],
+    "Axi B13": [
+      {
+        "mission": "Perita/Coral  (Defense)",
+        "rotation": "Rotation A",
+        "rarity": "Uncommon",
+        "chance": 10
+      },
+      {
+        "mission": "Perita/Coral  (Defense)",
+        "rotation": "Rotation C",
+        "rarity": "Rare",
+        "chance": 6.67
+      },
+      {
+        "mission": "Perita/Coral  (Defense)",
+        "rotation": "Rotation B",
+        "rarity": "Rare",
+        "chance": 5.66
+      }
+    ],
+    "Lith O8": [
+      {
+        "mission": "Perita/Basalt (Convoy)",
+        "rotation": "Rotation A",
+        "rarity": "Uncommon",
+        "chance": 10
+      },
+      {
+        "mission": "Perita/Basalt (Convoy)",
+        "rotation": "Rotation C",
+        "rarity": "Rare",
+        "chance": 6.67
+      },
+      {
+        "mission": "Perita/Basalt (Convoy)",
+        "rotation": "Rotation B",
+        "rarity": "Rare",
+        "chance": 5.66
+      }
+    ],
+    "Axi F6": [
+      {
+        "mission": "Perita/Basalt (Convoy)",
+        "rotation": "Rotation A",
+        "rarity": "Uncommon",
+        "chance": 10
+      },
+      {
+        "mission": "Perita/Basalt (Convoy)",
+        "rotation": "Rotation C",
+        "rarity": "Rare",
+        "chance": 6.67
+      },
+      {
+        "mission": "Perita/Basalt (Convoy)",
+        "rotation": "Rotation B",
+        "rarity": "Rare",
+        "chance": 5.66
+      }
+    ],
+    "Axi S22": [
+      {
+        "mission": "Perita/Basalt (Convoy)",
+        "rotation": "Rotation A",
+        "rarity": "Uncommon",
+        "chance": 10
+      },
+      {
+        "mission": "Perita/Basalt (Convoy)",
+        "rotation": "Rotation C",
+        "rarity": "Rare",
+        "chance": 6.67
+      },
+      {
+        "mission": "Perita/Basalt (Convoy)",
+        "rotation": "Rotation B",
+        "rarity": "Rare",
+        "chance": 5.66
+      }
+    ],
+    "Meso V19": [
+      {
+        "mission": "Perita/Basalt (Convoy)",
+        "rotation": "Rotation A",
+        "rarity": "Uncommon",
+        "chance": 10
+      },
+      {
+        "mission": "Perita/Basalt (Convoy)",
+        "rotation": "Rotation C",
+        "rarity": "Rare",
+        "chance": 6.67
+      },
+      {
+        "mission": "Perita/Basalt (Convoy)",
+        "rotation": "Rotation B",
+        "rarity": "Rare",
+        "chance": 5.66
+      }
     ]
   },
   "vaultedRelics": [
@@ -2113,6 +2495,9 @@
     "Axi A19",
     "Axi A2",
     "Axi A20",
+    "Axi A21",
+    "Axi A22",
+    "Axi A23",
     "Axi A3",
     "Axi A4",
     "Axi A5",
@@ -2121,6 +2506,7 @@
     "Axi A8",
     "Axi A9",
     "Axi B1",
+    "Axi B10",
     "Axi B2",
     "Axi B3",
     "Axi B4",
@@ -2145,6 +2531,7 @@
     "Axi D3",
     "Axi D4",
     "Axi D5",
+    "Axi D6",
     "Axi E1",
     "Axi E2",
     "Axi F1",
@@ -2205,6 +2592,7 @@
     "Axi N11",
     "Axi N12",
     "Axi N13",
+    "Axi N14",
     "Axi N2",
     "Axi N3",
     "Axi N4",
@@ -2220,6 +2608,7 @@
     "Axi O5",
     "Axi O6",
     "Axi P1",
+    "Axi P10",
     "Axi P2",
     "Axi P3",
     "Axi P4",
@@ -2244,6 +2633,8 @@
     "Axi S18",
     "Axi S19",
     "Axi S2",
+    "Axi S20",
+    "Axi S21",
     "Axi S3",
     "Axi S4",
     "Axi S5",
@@ -2254,6 +2645,7 @@
     "Axi T10",
     "Axi T11",
     "Axi T12",
+    "Axi T13",
     "Axi T2",
     "Axi T3",
     "Axi T4",
@@ -2286,6 +2678,8 @@
     "Lith A1",
     "Lith A10",
     "Lith A11",
+    "Lith A12",
+    "Lith A13",
     "Lith A2",
     "Lith A3",
     "Lith A4",
@@ -2297,6 +2691,7 @@
     "Lith B1",
     "Lith B10",
     "Lith B11",
+    "Lith B12",
     "Lith B2",
     "Lith B3",
     "Lith B4",
@@ -2311,6 +2706,7 @@
     "Lith C12",
     "Lith C13",
     "Lith C14",
+    "Lith C15",
     "Lith C2",
     "Lith C3",
     "Lith C4",
@@ -2335,6 +2731,7 @@
     "Lith G11",
     "Lith G12",
     "Lith G13",
+    "Lith G14",
     "Lith G2",
     "Lith G3",
     "Lith G4",
@@ -2357,6 +2754,7 @@
     "Lith K1",
     "Lith K10",
     "Lith K11",
+    "Lith K12",
     "Lith K2",
     "Lith K3",
     "Lith K4",
@@ -2372,6 +2770,7 @@
     "Lith L5",
     "Lith L6",
     "Lith L7",
+    "Lith L8",
     "Lith M1",
     "Lith M10",
     "Lith M2",
@@ -2416,6 +2815,7 @@
     "Lith P9",
     "Lith Q1",
     "Lith Q2",
+    "Lith Q3",
     "Lith R1",
     "Lith R2",
     "Lith R3",
@@ -2431,6 +2831,7 @@
     "Lith S16",
     "Lith S17",
     "Lith S2",
+    "Lith S20",
     "Lith S3",
     "Lith S4",
     "Lith S5",
@@ -2443,6 +2844,7 @@
     "Lith T11",
     "Lith T12",
     "Lith T13",
+    "Lith T14",
     "Lith T2",
     "Lith T3",
     "Lith T4",
@@ -2453,6 +2855,7 @@
     "Lith T9",
     "Lith V1",
     "Lith V10",
+    "Lith V11",
     "Lith V2",
     "Lith V3",
     "Lith V4",
@@ -2494,6 +2897,7 @@
     "Meso B9",
     "Meso C1",
     "Meso C10",
+    "Meso C11",
     "Meso C2",
     "Meso C3",
     "Meso C4",
@@ -2509,6 +2913,8 @@
     "Meso D5",
     "Meso D6",
     "Meso D7",
+    "Meso D8",
+    "Meso D9",
     "Meso E1",
     "Meso E2",
     "Meso E3",
@@ -2516,6 +2922,7 @@
     "Meso E5",
     "Meso E6",
     "Meso E7",
+    "Meso E8",
     "Meso F1",
     "Meso F2",
     "Meso F3",
@@ -2541,6 +2948,7 @@
     "Meso H8",
     "Meso I1",
     "Meso I2",
+    "Meso I3",
     "Meso K1",
     "Meso K2",
     "Meso K3",
@@ -2548,10 +2956,12 @@
     "Meso K5",
     "Meso K6",
     "Meso K7",
+    "Meso K8",
     "Meso L1",
     "Meso L2",
     "Meso L3",
     "Meso L4",
+    "Meso L5",
     "Meso M1",
     "Meso M2",
     "Meso M3",
@@ -2630,7 +3040,11 @@
     "Meso V11",
     "Meso V12",
     "Meso V14",
+    "Meso V15",
+    "Meso V16",
+    "Meso V17",
     "Meso V2",
+    "Meso V20",
     "Meso V3",
     "Meso V4",
     "Meso V5",
@@ -2643,6 +3057,7 @@
     "Meso W3",
     "Meso W4",
     "Meso W5",
+    "Meso X1",
     "Meso Y1",
     "Meso Z1",
     "Meso Z2",
@@ -2657,6 +3072,7 @@
     "Neo A13",
     "Neo A14",
     "Neo A15",
+    "Neo A16",
     "Neo A2",
     "Neo A3",
     "Neo A4",
@@ -2675,11 +3091,14 @@
     "Neo B8",
     "Neo B9",
     "Neo C1",
+    "Neo C11",
     "Neo C2",
     "Neo C3",
     "Neo C4",
     "Neo C5",
     "Neo C6",
+    "Neo C8",
+    "Neo C9",
     "Neo D1",
     "Neo D10",
     "Neo D2",
@@ -2711,6 +3130,7 @@
     "Neo H2",
     "Neo H3",
     "Neo H4",
+    "Neo H5",
     "Neo I1",
     "Neo I2",
     "Neo I3",
@@ -2750,6 +3170,7 @@
     "Neo N22",
     "Neo N23",
     "Neo N24",
+    "Neo N25",
     "Neo N3",
     "Neo N4",
     "Neo N5",
@@ -2760,8 +3181,10 @@
     "Neo O1",
     "Neo O2",
     "Neo O3",
+    "Neo O4",
     "Neo P1",
     "Neo P10",
+    "Neo P11",
     "Neo P2",
     "Neo P3",
     "Neo P4",
@@ -2797,6 +3220,7 @@
     "Neo S9",
     "Neo T1",
     "Neo T10",
+    "Neo T11",
     "Neo T2",
     "Neo T3",
     "Neo T4",
@@ -2808,6 +3232,8 @@
     "Neo V1",
     "Neo V10",
     "Neo V11",
+    "Neo V12",
+    "Neo V13",
     "Neo V2",
     "Neo V3",
     "Neo V4",
@@ -2818,6 +3244,7 @@
     "Neo W1",
     "Neo W2",
     "Neo X1",
+    "Neo Y1",
     "Neo Z1",
     "Neo Z10",
     "Neo Z11",
