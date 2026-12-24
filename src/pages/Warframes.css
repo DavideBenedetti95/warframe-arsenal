@@ -236,6 +236,15 @@
   color: var(--wf-text-dim);
 }
 
+.warframe-card__introduced {
+  margin-left: auto;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--wf-gold);
+  opacity: 0.85;
+}
+
 .warframe-card__mr-icon {
   width: 14px;
   height: 14px;

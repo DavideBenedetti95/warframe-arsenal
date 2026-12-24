@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
 import { getWeapons, VARIANT_COLORS } from "../lib/weapon";
 import "./Weapons.css";
@@ -67,18 +67,15 @@ export default function Weapons() {
     setSearchQuery("");
   };
 
-  const filtered = useMemo(() => {
+  const matchesIgnoringMr = useMemo(() => {
     const seenZawComponents = new Set();
-    
+
     return weapons
       .filter((w) => w.slot === slot)
-      .filter((w) => w.masteryReq <= mr)
       .filter((w) => {
-        // Hide Zaw components if showZawComponents is false (only when slot is Melee)
         if (slot === "Melee" && !showZawComponents && w.type === "Zaw Component") {
           return false;
         }
-        // Deduplicate Zaw components by name (keep only first occurrence)
         if (slot === "Melee" && w.type === "Zaw Component") {
           if (seenZawComponents.has(w.name)) {
             return false;
@@ -89,7 +86,6 @@ export default function Weapons() {
       })
       .filter((w) => selectedTypes.length === 0 || selectedTypes.includes(w.type))
       .filter((w) => {
-        // Matches variant filter
         if (selectedVariants.length === 0) return true;
         const weaponVariant = w.variantType || "Base";
         if (selectedVariants.includes("Syndicate")) {
@@ -99,14 +95,31 @@ export default function Weapons() {
         if (selectedVariants.includes("Base") && !w.variantType) return true;
         return false;
       })
-      .filter((w) => 
-        searchQuery === "" || 
+      .filter((w) =>
+        searchQuery === "" ||
         w.name.toLowerCase().includes(searchQuery.toLowerCase())
-      )
+      );
+  }, [weapons, slot, selectedTypes, selectedVariants, searchQuery, showZawComponents]);
+
+  const filtered = useMemo(() => {
+    return matchesIgnoringMr
+      .filter((w) => w.masteryReq <= mr)
       .sort((a, b) => a.masteryReq - b.masteryReq || a.name.localeCompare(b.name));
-  }, [weapons, mr, slot, selectedTypes, selectedVariants, searchQuery, showZawComponents]);
+  }, [matchesIgnoringMr, mr]);
 
   const hasActiveFilters = selectedTypes.length > 0 || selectedVariants.length > 0 || searchQuery !== "";
+
+  const minMrForMatches = matchesIgnoringMr.length
+    ? Math.min(...matchesIgnoringMr.map((w) => w.masteryReq))
+    : null;
+
+  // Kuva/Tenet (and name search) sit above the default MR 8, so raise MR when filters would otherwise hide every match.
+  useEffect(() => {
+    if (!hasActiveFilters) return;
+    if (filtered.length > 0) return;
+    if (minMrForMatches == null) return;
+    if (minMrForMatches > mr) setMr(minMrForMatches);
+  }, [hasActiveFilters, filtered.length, minMrForMatches, mr]);
 
   return (
     <div className="weapons-page">
@@ -243,10 +256,11 @@ export default function Weapons() {
             <div className="empty-state__icon">⚔</div>
             <h3 className="empty-state__title">No weapons found</h3>
             <p className="empty-state__text">
-              {hasActiveFilters 
-                ? "Try removing some filters"
-                : "Increase your Mastery Rank to unlock new weapons"
-              }
+              {hasActiveFilters && minMrForMatches != null && minMrForMatches > mr
+                ? `Matching weapons require Mastery Rank ${minMrForMatches}+`
+                : hasActiveFilters
+                  ? "Try removing some filters"
+                  : "Increase your Mastery Rank to unlock new weapons"}
             </p>
           </div>
         ) : (

@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { getWarframes, WARFRAME_VARIANT_COLORS } from "../lib/warframe";
+import { getWarframes, WARFRAME_VARIANT_COLORS, compareWarframesByRelease } from "../lib/warframe";
 import "./Warframes.css";
 
 // Mastery Rank icon SVG
@@ -23,11 +23,18 @@ const VAULT_STATUS = [
   { id: "available", label: "Non Vaulted", color: "#2ecc71" },
 ];
 
+const SORT_OPTIONS = [
+  { id: "name", label: "Name" },
+  { id: "newest", label: "Newest" },
+  { id: "oldest", label: "Oldest" },
+];
+
 export default function Warframes() {
   const [mr, setMr] = useState(8);
   const [selectedVariants, setSelectedVariants] = useState([]);
   const [selectedVaultStatus, setSelectedVaultStatus] = useState([]);
   const [searchQuery, setSearchQuery] = useState("");
+  const [sortBy, setSortBy] = useState("name");
 
   const warframes = useMemo(() => getWarframes(), []);
 
@@ -77,8 +84,13 @@ export default function Warframes() {
         searchQuery === "" || 
         w.name.toLowerCase().includes(searchQuery.toLowerCase())
       )
-      .sort((a, b) => a.name.localeCompare(b.name));
-  }, [warframes, mr, selectedVariants, selectedVaultStatus, searchQuery]);
+      .sort((a, b) => {
+        if (sortBy === "newest" || sortBy === "oldest") {
+          return compareWarframesByRelease(a, b, sortBy);
+        }
+        return a.name.localeCompare(b.name);
+      });
+  }, [warframes, mr, selectedVariants, selectedVaultStatus, searchQuery, sortBy]);
 
   const hasActiveFilters = selectedVariants.length > 0 || selectedVaultStatus.length > 0 || searchQuery !== "";
 
@@ -162,6 +174,21 @@ export default function Warframes() {
           </div>
         </div>
 
+        <div className="filter-group">
+          <span className="filter-group__label">Sort</span>
+          <div className="filter-chips">
+            {SORT_OPTIONS.map((option) => (
+              <button
+                key={option.id}
+                className={`filter-chip ${sortBy === option.id ? "filter-chip--active" : ""}`}
+                onClick={() => setSortBy(option.id)}
+              >
+                {option.label}
+              </button>
+            ))}
+          </div>
+        </div>
+
         {hasActiveFilters && (
           <button className="clear-filters-btn" onClick={clearFilters}>
             ✕ Clear filters
@@ -232,6 +259,9 @@ export default function Warframes() {
                 <div className="warframe-card__mr">
                   <MRIcon />
                   <span>MR {w.masteryReq}</span>
+                  {w.introduced && (
+                    <span className="warframe-card__introduced">{w.introduced}</span>
+                  )}
                 </div>
               </div>
               
